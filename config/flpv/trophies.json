@@ -1,0 +1,369 @@
+{
+  "version": 18,
+  "converted": true,
+  "kill": 10,
+  "execution": 13,
+  "vehicleLight": 25,
+  "vehicleHeavy": 60,
+  "supply": 100,
+  "squareWin": 100,
+  "squareWinFund": 1000,
+  "squareLoss": 40,
+  "squareLossFund": 400,
+  "squareMinFighters": 5,
+  "squareMinSeconds": 180,
+  "victimRepeatMinutes": 30,
+  "incomeFactor": 0.6666666666666666,
+  "pmcFactor": 3.0,
+  "ssoFactor": 1.3,
+  "pmcKillFactor": 1.5,
+  "researchFactor": 3.0,
+  "discountPerDay": 0.1,
+  "discountFloor": 0.5,
+  "trophiesPerPoint": 40,
+  "materialsPerTrophy": 10,
+  "dollarsPerMaterial": 3,
+  "gunNode": [
+    0,
+    0,
+    0,
+    800,
+    1000,
+    1400,
+    3600,
+    4800
+  ],
+  "sniperFactor": 1.25,
+  "attachmentNodePerPoint": 100,
+  "armorNodePerPoint": 80,
+  "vehicleNodeLight": 1500,
+  "vehicleNodeHeavy": 7000,
+  "vehicleNodeAir": 6000,
+  "otherNodePerPoint": 20,
+  "nodePrices": [
+    {
+      "match": "hare:mccs5@4",
+      "price": 4000
+    },
+    {
+      "match": "tacz:hm50b",
+      "price": 7000
+    },
+    {
+      "match": "tigr:",
+      "price": 1500
+    },
+    {
+      "match": "scorpion:",
+      "price": 900
+    },
+    {
+      "match": "btr80:btr80a",
+      "price": 4000
+    },
+    {
+      "match": "btr80:",
+      "price": 3000
+    },
+    {
+      "match": "bmp2:bmp2m|bmd4:",
+      "price": 5000
+    },
+    {
+      "match": "bmp2:",
+      "price": 4000
+    },
+    {
+      "match": "brdm2:",
+      "price": 2000
+    },
+    {
+      "match": "ural4320_s60",
+      "price": 2500
+    },
+    {
+      "match": "sprutb:",
+      "price": 2500
+    },
+    {
+      "match": "humvee:.*tow",
+      "price": 1400
+    },
+    {
+      "match": "humvee:",
+      "price": 900
+    },
+    {
+      "match": "maxxpro:",
+      "price": 1200
+    },
+    {
+      "match": "varta:varta2_m2",
+      "price": 2500
+    },
+    {
+      "match": "varta:",
+      "price": 2000
+    },
+    {
+      "match": "bradley:",
+      "price": 4500
+    },
+    {
+      "match": "cv90:",
+      "price": 5000
+    },
+    {
+      "match": "mi8:mi8amtsh",
+      "price": 6000
+    },
+    {
+      "match": "mi8:",
+      "price": 4000
+    },
+    {
+      "match": "t72:tos1a|leopard:|t84:|leclerc:",
+      "price": 12000
+    },
+    {
+      "match": "bm21:|himars:",
+      "price": 10000
+    },
+    {
+      "match": "t72:t72av|abrams:|t64:t64bm2",
+      "price": 10000
+    },
+    {
+      "match": "t72:|t64:",
+      "price": 7000
+    },
+    {
+      "match": "f16:",
+      "price": 10000
+    },
+    {
+      "match": "su25:|ah1z:",
+      "price": 8000
+    },
+    {
+      "match": "ivf:zu23",
+      "price": 1500
+    },
+    {
+      "match": "ivf:igla|ivf:stinger",
+      "price": 1000
+    },
+    {
+      "match": "ivf:javelin",
+      "price": 3000
+    },
+    {
+      "match": "ivf:rpg29",
+      "price": 1000
+    },
+    {
+      "match": "ivf:mk153",
+      "price": 700
+    },
+    {
+      "match": "ivf:rpg27|ivf:rpo|tacz:m320|daffas_arsenal:m79",
+      "price": 500
+    },
+    {
+      "match": "ivf:rpg26|ivf:at4",
+      "price": 300
+    },
+    {
+      "match": "ivf:rpg18|ivf:m72",
+      "price": 200
+    },
+    {
+      "match": "ivf:tow_m220",
+      "price": 1200
+    },
+    {
+      "match": "ivf:mortar_2b11",
+      "price": 1500
+    },
+    {
+      "match": "ivf:mortar",
+      "price": 800
+    },
+    {
+      "match": "explosives:tm_62",
+      "price": 500
+    },
+    {
+      "match": "explosives:",
+      "price": 200
+    },
+    {
+      "match": "allah:|lrtactical:",
+      "price": 200
+    },
+    {
+      "match": "fullfud:fpv_drone_strike",
+      "price": 1500
+    },
+    {
+      "match": "fullfud:fpv_drone_rpg26",
+      "price": 2000
+    },
+    {
+      "match": "fullfud:fpv_drone",
+      "price": 2500
+    },
+    {
+      "match": "fullfud:camera_drone_controller",
+      "price": 400
+    },
+    {
+      "match": "fullfud:camera_drone",
+      "price": 800
+    },
+    {
+      "match": "fullfud:reb_battery",
+      "price": 500
+    },
+    {
+      "match": "fullfud:reb_",
+      "price": 1000
+    },
+    {
+      "match": "fullfud:p1_sun",
+      "price": 1500
+    },
+    {
+      "match": "fullfud:shahed_launcher|fullfud:shahed_strike_planner",
+      "price": 600
+    },
+    {
+      "match": "fullfud:shahed_238",
+      "price": 3500
+    },
+    {
+      "match": "fullfud:shahed",
+      "price": 3000
+    },
+    {
+      "match": "fullfud:geran",
+      "price": 5000
+    },
+    {
+      "match": "fullfud:launcherfp5",
+      "price": 3000
+    },
+    {
+      "match": "fullfud:fp5",
+      "price": 9000
+    }
+  ],
+  "gunPrice": [
+    0,
+    0,
+    0,
+    20,
+    30,
+    45,
+    60,
+    80
+  ],
+  "vehicleLightPrice": 40,
+  "vehicleHeavyPrice": 250,
+  "vehicleAirPrice": 300,
+  "factoryPrices": [
+    {
+      "match": "t72:tos1a",
+      "price": 300
+    },
+    {
+      "match": "bm21:|himars:",
+      "price": 250
+    },
+    {
+      "match": "t72:t72av|t64:t64bm2|t84:|leopard:|abrams:|leclerc:",
+      "price": 350
+    },
+    {
+      "match": "t72:|t64:|t84:|leopard:|abrams:|leclerc:",
+      "price": 250
+    },
+    {
+      "match": "bradley:|cv90:|bmp2:|bmd4:|btr80:|varta:|sprutb:",
+      "price": 120
+    },
+    {
+      "match": "ural4320_s60|brdm2:",
+      "price": 80
+    },
+    {
+      "match": "mi8:mi8amtsh",
+      "price": 250
+    },
+    {
+      "match": "mi8:",
+      "price": 200
+    },
+    {
+      "match": "fracturepoint:(elite_|killa_|tagilla_).*(chestplate|helmet)|fracturepoint:.*squad_leader_(chestplate|helmet)",
+      "price": 40
+    },
+    {
+      "match": "ivf:zu23",
+      "price": 150
+    },
+    {
+      "match": "ivf:tow_m220|ivf:mortar_2b11",
+      "price": 100
+    },
+    {
+      "match": "ivf:javelin",
+      "price": 80
+    },
+    {
+      "match": "ivf:mortar_2b14|ivf:igla|ivf:stinger",
+      "price": 60
+    },
+    {
+      "match": "ivf:rpg29|ivf:mk153",
+      "price": 40
+    },
+    {
+      "match": "ivf:(rpg|rpo|at4|m72)",
+      "price": 10
+    },
+    {
+      "match": "fullfud:(fpv_)?.*battery|fullfud:.*(controller|planner|launcher)",
+      "price": 0
+    },
+    {
+      "match": "fullfud:fpv_drone|fullfud:camera_drone",
+      "price": 40
+    },
+    {
+      "match": "fullfud:p1_sun|fullfud:reb_",
+      "price": 60
+    },
+    {
+      "match": "fullfud:shahed_238",
+      "price": 250
+    },
+    {
+      "match": "fullfud:shahed",
+      "price": 150
+    },
+    {
+      "match": "fullfud:geran",
+      "price": 300
+    },
+    {
+      "match": "fullfud:fp5",
+      "price": 500
+    },
+    {
+      "match": "tacz:(sight_infitac_fmp13|scope_reap_ir|scope_xl50)",
+      "price": 40
+    }
+  ],
+  "hangarFactor": 0.6666666666666666
+}

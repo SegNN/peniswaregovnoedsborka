@@ -1,0 +1,153 @@
+{
+  "config": {
+    "version": 40,
+    "enabled": true,
+    "freeWeaponDollars": 120,
+    "freeVehicleMassKg": 9000,
+    "dollarsFactor": 0.5,
+    "maxVehicleDollars": 6000,
+    "materialsFactor": 1.0,
+    "weaponDollarsFactor": 10.0,
+    "weaponMaterialsFactor": 10.0,
+    "vehiclePointsLight": 40,
+    "vehiclePointsHeavy": 50,
+    "vehiclePointsAir": 51,
+    "weaponPointsDivisor": 5,
+    "pointsPerScore": 0.0,
+    "pointsPerSquare": 15,
+    "hourLeadPoints": 5,
+    "hourTrailPoints": 3,
+    "losePoints": 5,
+    "orgPointsPerScore": 1.0,
+    "freeWeaponTier": 2,
+    "weaponTierChain": true,
+    "weaponTierDollars": [
+      0,
+      300,
+      600,
+      1200,
+      2000,
+      2800,
+      3500,
+      5000
+    ],
+    "weaponTierMaterials": [
+      0,
+      30,
+      60,
+      120,
+      200,
+      280,
+      350,
+      500
+    ],
+    "weaponTierPoints": [
+      0,
+      0,
+      10,
+      25,
+      40,
+      60,
+      80,
+      120
+    ],
+    "sideVehiclePoints": {
+      "red": {
+        "toyota:toyota": 15,
+        "bmp2:bmp2": 113,
+        "t72:t72a": 150,
+        "t72:t72av": 150,
+        "paz3205:paz3205": 20,
+        "tigr:gaz_tiger_m": 25,
+        "btr80:btr80up": 75
+      },
+      "blue": {
+        "abrams:m1a2": 150,
+        "bradley:m2a3": 113
+      }
+    },
+    "sideFreeGuns": {
+      "red": [
+        "tacz:rpg7",
+        "maxstuff:ak107"
+      ],
+      "blue": [
+        "tacz:urgi"
+      ]
+    },
+    "sniperResearchFactor": 2.0,
+    "attachmentPoints": {
+      "tacz:scope_standard_8x": 4,
+      "tacz:muzzle_brake_trex": 2,
+      "tacz:sight_coyote": 2,
+      "tacz:muzzle_compensator_trident": 2,
+      "tacz:muzzle_silencer_phantom_s1": 4,
+      "tacz:scope_elcan_4x": 4,
+      "tacz:scope_lpvo_1_6": 3,
+      "tacz:oem_stock_tactical": 2,
+      "maxstuff:scope_pso1_ak": 3,
+      "tacz:sight_exp3": 2,
+      "tacz:muzzle_brake_pioneer": 1,
+      "tacz:oem_stock_light": 1,
+      "tacz:grip_vertical_military": 1,
+      "hare:muzzle_silencer_cs5": 1,
+      "tacz:scope_hamr": 3,
+      "tacz:muzzle_brake_cthulhu": 2,
+      "tacz:sight_t1": 1,
+      "tacz:sight_fastfire_rifle": 1,
+      "tacz:scope_acog_ta31": 3,
+      "tacz:sight_552": 2,
+      "tacz:laser_peq15": 1,
+      "tacz:grip_magpul_afg_2": 2,
+      "maxstuff:stock_ak_ar": 2,
+      "tacz:stock_ak12": 3,
+      "tacz:sight_okp7": 1,
+      "tacz:extended_mag_1": 1,
+      "tacz:extended_mag_2": 2,
+      "tacz:extended_mag_3": 3,
+      "tacz:laser_compact": 2,
+      "tacz:scope_mk5hd": 4,
+      "tacz:sight_acro_rifle": 2,
+      "tacz:muzzle_silencer_ursus": 3,
+      "tacz:muzzle_brake_cyclone_d2": 1
+    },
+    "itemPoints": {
+      "fullfud:fpv_drone_rpg26": 15,
+      "ivf:tow_m220": 30,
+      "ivf:mortar_2b14": 20,
+      "lrtactical:throwable": 3,
+      "fullfud:fpv_drone_strike_x4": 10,
+      "fullfud:p1_sun": 75,
+      "ivf:mortar_2b11": 35,
+      "fullfud:shahed_136": 100,
+      "fullfud:shahed_strike_planner": 30,
+      "fullfud:camera_drone_controller": 10,
+      "fullfud:camera_drone": 6,
+      "fullfud:shahed_launcher": 10
+    },
+    "blockUnresearchedUse": true,
+    "pointsFactor": 1.2,
+    "pmcPointsDiv": 1.0,
+    "killPoints": 0.12,
+    "vehiclePoints": 0.24,
+    "sectorPoints": 0.004,
+    "executionPoints": 0.24,
+    "notFreeVehicles": [
+      "humvee:m1167_m2",
+      "humvee:m1167_mk19",
+      "humvee:m1036_tow",
+      "humvee:m1167_crows",
+      "humvee:m1046_tow",
+      "humvee:m1114_m2",
+      "tigr:gaz_tiger_m",
+      "brdm2:brdm2",
+      "sprutb:sprutb",
+      "scorpion:scorpion_ags",
+      "scorpion:scorpion_kord",
+      "bm21:bm21",
+      "himars:himars"
+    ]
+  },
+  "unlocked": {},
+  "points": {}
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "enabled": true,
+  "days": 5.0,
+  "checkMinutes": 30,
+  "batchPerSecond": 25,
+  "resetsPerSecond": 3,
+  "playersPerDay": 5,
+  "exemptOpLevel": 2,
+  "exempt": [],
+  "since": 1798539775597
+}

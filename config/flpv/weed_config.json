@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "dealerPeriodHours": 5.0,
+  "dealerStayHours": 2.0,
+  "goods": {
+    "weed_table": 250,
+    "weed_pot": 50,
+    "weed_bucket": 25,
+    "weed_watering_can": 25,
+    "weed_seed": 100,
+    "weed_pruner": 25,
+    "weed_zipbag": 5,
+    "weed_tape_black": 40,
+    "weed_tape_orange": 40,
+    "minecraft:paper": 5,
+    "tobacco_seed": 60,
+    "minecraft:glass_bottle": 10,
+    "pipe_blank": 40,
+    "vape": 300
+  },
+  "maxBuyCount": 16,
+  "customers": 6,
+  "minCount": 3,
+  "maxCount": 8,
+  "priceMin": 160,
+  "priceMax": 210,
+  "priceStep": 5,
+  "fine": 100,
+  "cooldownMinutes": 40,
+  "secondsPerStash": 210,
+  "hourCap": 2160,
+  "minRankLevel": 1
+}

@@ -1,0 +1,10 @@
+{
+  "config": {
+    "version": 1,
+    "materialsPerBlock": 2,
+    "restoreBlocksPerTick": 6,
+    "checkBlocksPerTick": 2000,
+    "maxVolume": 400000
+  },
+  "bridges": {}
+}

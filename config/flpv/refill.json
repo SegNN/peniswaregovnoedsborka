@@ -1,0 +1,11 @@
+{
+  "config": {
+    "intervalMinutes": 20,
+    "materialsChance": 60,
+    "materialsMin": 5,
+    "materialsMax": 20,
+    "weaponChance": 40,
+    "armorChance": 30
+  },
+  "points": []
+}

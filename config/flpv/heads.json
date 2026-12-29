@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "enabled": false,
+  "longPollWaitSeconds": 25,
+  "batchSize": 32,
+  "fallbackPollSeconds": 2,
+  "logEverySeconds": 300,
+  "keepAfterLogoutMinutes": 5
+}

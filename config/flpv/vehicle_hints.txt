@@ -1,0 +1,6 @@
+enabled=true
+mts_car:driver
+mts_air:pilot
+mts_car:gunner
+ivf_car:driver
+ivf_bike:driver

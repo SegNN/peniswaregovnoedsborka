@@ -1,0 +1,47 @@
+
+[animation]
+	enable = true
+	enable_camera_animation = true
+	enable_first_person_view_animation = true
+
+	[animation.availability]
+		"parcool:fast_run" = false
+		"parcool:crawl" = false
+		"parcool:dodge_right" = false
+		"parcool:dodge_front" = false
+		"parcool:dodge_back" = false
+		"parcool:hang_on" = true
+		"parcool:climb_up" = true
+		"parcool:climb_up_jump" = false
+		"parcool:trick_jump_back" = false
+		"parcool:trick_jump_forward" = false
+		"parcool:stride" = false
+		"parcool:slide_down" = false
+		"parcool:breakfall_no_move" = false
+		"parcool:breakfall_forward" = false
+		"parcool:horizontal_wall_run" = false
+		"parcool:slide" = false
+		"parcool:dive" = false
+		"parcool:skydive" = false
+		"parcool:dive_in_air" = false
+		"parcool:skydive_in_air" = false
+		"parcool:dive_into_water" = false
+		"parcool:jump_charging" = false
+		"parcool:charge_jump" = false
+		"parcool:vault_forward" = false
+		"parcool:vault_side" = false
+		"parcool:wall_jump" = true
+		"parcool:hide_in_block_stand" = false
+		"parcool:hide_in_block_crawl" = false
+		"parcool:hang_down" = true
+		"parcool:hang_down_jump_forward" = false
+		"parcool:hang_down_jump_backward" = false
+		"parcool:ride_zipline" = false
+		"parcool:wall_run" = false
+		"parcool:castaway" = false
+		"parcool:pole_climb" = false
+		"parcool:fast_swim" = false
+		"parcool:grapple" = false
+		"parcool:long_jump" = false
+		"parcool:creative_fly" = false
+

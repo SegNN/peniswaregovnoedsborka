@@ -1,0 +1,17 @@
+{
+  "config": {
+    "ammoSlotsMin": 2,
+    "ammoSlotsMax": 5,
+    "ammoMin": 1,
+    "ammoMax": 9,
+    "foodSlotsMin": 1,
+    "foodSlotsMax": 3,
+    "foodMax": 10,
+    "materialsChance": 50,
+    "materialsMin": 5,
+    "materialsMax": 20,
+    "armorChance": 20,
+    "pistolChance": 4
+  },
+  "points": []
+}

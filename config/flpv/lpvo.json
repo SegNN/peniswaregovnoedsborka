@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "wheel": true,
+  "scopes": {
+    "tacz:scope_lpvo_1_6": {
+      "min": 1.0,
+      "max": 6.0,
+      "clicks": 3.0
+    }
+  }
+}

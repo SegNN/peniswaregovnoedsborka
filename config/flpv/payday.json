@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "minMinutes": 40,
+  "version": 3,
+  "recruit": 10,
+  "privateFirst": 10,
+  "step": 10,
+  "max": 200,
+  "leader": 200,
+  "leaderBonus": 60,
+  "org": 300,
+  "sso": 300,
+  "afkMinutes": 5,
+  "percent": 70
+}

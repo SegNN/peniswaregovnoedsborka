@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dollars": 2,
+  "materials": 1,
+  "hourlyCap": 200,
+  "minSecondsBetween": 18,
+  "dropRadius": 2.5,
+  "routes": {},
+  "hours": {}
+}

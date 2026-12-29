@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "range": 30.0,
+  "relayRadius": 500,
+  "alertSeconds": 90,
+  "serviceMaterials": 20,
+  "loadStep": 50,
+  "ammoCapacity": 2000,
+  "posts": []
+}

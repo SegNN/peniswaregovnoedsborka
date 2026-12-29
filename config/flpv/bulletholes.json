@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "enabled": true,
+  "maxDecals": 300,
+  "lifetimeTicks": 3600,
+  "fadeoutTicks": 200,
+  "depthBump": 0.012,
+  "positionJitter": 0.025,
+  "baseScale": 0.3,
+  "scaleDamageMultiplier": 0.008,
+  "normalTintR": 210,
+  "normalTintG": 205,
+  "normalTintB": 200,
+  "tintRandomRange": 46,
+  "explosionDecals": true,
+  "shrapnelDecals": true,
+  "explosionScale": 2.0,
+  "shrapnelMinSpacing": 0.3,
+  "maxExplosionRays": 20,
+  "shrapnelRayLength": 11.0,
+  "renderDistance": 64
+}

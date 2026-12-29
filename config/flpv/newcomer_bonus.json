@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "amount": 200,
+  "materials": 100,
+  "season": 1,
+  "given": {},
+  "played": {},
+  "grants": [],
+  "nextGrant": 1
+}

@@ -1,0 +1,60 @@
+{
+  "config": {
+    "version": 0,
+    "personalPriceFactor": 1.5,
+    "personalMarkup": 1.3,
+    "personalFleetFactor": 1.5,
+    "personalMaterialsFactor": 1.0,
+    "personalModelFactor": {
+      "humvee:m1167_m2": 1.5,
+      "humvee:m1036_tow": 2.0,
+      "humvee:m1167_mk19": 1.75
+    },
+    "redPersonalBanned": [
+      "humvee:",
+      "quad:"
+    ],
+    "bluePersonalBanned": [
+      "pitbike:"
+    ],
+    "logisticsOnly": [],
+    "personalMinDollars": 500,
+    "personalMinMaterials": 40,
+    "researchPriceFactor": 1.5,
+    "skinDollars": 200,
+    "kitPriceFactor": 0.25,
+    "kitMinDollars": 750,
+    "kitFixedDollars": {
+      "toy_tree": 50,
+      "toy_santa": 50,
+      "toy_dog": 50,
+      "toy_pendant": 50,
+      "garland": 250
+    },
+    "factionDollarsFactor": 1.0,
+    "factionResearch": false,
+    "graffitiCoins": 200,
+    "storeRangeBlocks": 60.0,
+    "vehicleReachBlocks": 9.0,
+    "sessionSeconds": 900,
+    "heavyMassKg": 20000,
+    "classOverrides": {},
+    "ivfReplacesQmp": true,
+    "ivfOnly": true,
+    "fleetVersion": 12,
+    "ivfReplaces": {
+      "humvee": [
+        "qmp_n:humvee"
+      ],
+      "tigr": [
+        "qmp_s:gaz_tiger"
+      ],
+      "maxxpro": [
+        "qmp_n:maxxpro"
+      ]
+    }
+  },
+  "red": [],
+  "blue": [],
+  "pmc": []
+}

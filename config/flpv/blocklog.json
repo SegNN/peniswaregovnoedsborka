@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "enabled": true,
+  "keepDays": 14,
+  "maxTotalMb": 2048,
+  "flushSeconds": 5,
+  "logExplosions": true,
+  "maxExplosionBlocks": 2000,
+  "inspectLines": 10
+}

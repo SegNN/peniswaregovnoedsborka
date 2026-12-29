@@ -1,0 +1,35 @@
+
+#Player revive settings
+[revive]
+	#Skip the downed state when nobody could revive you: a local world with one
+	#player in it. Fatal damage kills normally instead of leaving you bleeding out
+	#for the full timer with no way back up.
+	#A local world opened to LAN still knocks players down once a second player
+	#joins, since somebody is then there to do the reviving.
+	disableInSingleplayer = true
+	#Refuse attacking and interacting while a player is knocked down: no hitting
+	#mobs, using or placing items, opening blocks, or shooting. A player on the
+	#floor waiting to be revived should not still be fighting.
+	#Turn this off to let a downed player keep using their hands.
+	#Holding attack to give up works either way.
+	blockActionsWhileKnocked = true
+	#Seconds before a downed player bleeds out.
+	#Range: 5 ~ 3600
+	downedSeconds = 60
+	#Damage a downed player can take before dying.
+	#Range: 1.0 ~ 10000.0
+	knockedHealth = 50.0
+	#Seconds of active reviving needed to reach 100%.
+	#Range: 1 ~ 300
+	reviveSeconds = 10
+	#Seconds for a full revive bar to decay back to zero after reviving stops.
+	#Partial progress is retained while it decays and can be resumed.
+	#Range: 1 ~ 3600
+	reviveDecaySeconds = 30
+	#Health, in hearts, restored by a successful revive.
+	#Range: 0.5 ~ 100.0
+	reviveHearts = 2.5
+	#Seconds after a revive before that player can be downed again. Use 0 to disable.
+	#Range: 0 ~ 3600
+	secondChanceCooldownSeconds = 120
+

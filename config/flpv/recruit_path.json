@@ -1,0 +1,40 @@
+{
+  "config": {
+    "enabled": true,
+    "version": 1,
+    "stepDollars": [
+      50,
+      50,
+      0,
+      0,
+      50,
+      50,
+      50,
+      50,
+      100,
+      50,
+      50,
+      50,
+      50,
+      0,
+      50,
+      0,
+      50
+    ],
+    "earnDollars": 500,
+    "factoryQuestFactor": 1.5,
+    "finalDollars": 200,
+    "rangeHits": 10,
+    "factoryShifts": 10,
+    "kppSeconds": 900,
+    "mineOres": 3,
+    "newcomerDays": 7
+  },
+  "players": {},
+  "firstSeen": {
+    "01374159-f41e-3afb-a5e6-8c91a971e1b2": 1798539775569
+  },
+  "seeded": true,
+  "restart": 1,
+  "kits": []
+}

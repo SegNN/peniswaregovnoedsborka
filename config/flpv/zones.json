@@ -1,0 +1,16 @@
+[
+  {
+    "id": "test_factory",
+    "type": "FACTORY",
+    "dimension": "minecraft:overworld",
+    "minX": -151.0,
+    "minY": 170.0,
+    "minZ": -100.0,
+    "maxX": -126.0,
+    "maxY": 182.0,
+    "maxZ": -75.0,
+    "name": "ТЕСТОВАЯ ЗОНА ЗАВОДА",
+    "floorY": -2147483648,
+    "side": ""
+  }
+]

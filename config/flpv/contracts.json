@@ -1,0 +1,177 @@
+{
+  "version": 5,
+  "enabled": true,
+  "perPlayer": 5,
+  "tiers": [
+    2,
+    2,
+    1
+  ],
+  "allXp": 300,
+  "streakDays": 7,
+  "templates": [
+    {
+      "job": "SHIFT",
+      "title": "Отработать %d смен на станках завода",
+      "target": 10,
+      "targetMax": 20,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "VEIN",
+      "title": "Добыть %d руды в жилах шахты",
+      "target": 15,
+      "targetMax": 25,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "KILL",
+      "title": "Убить бойцов противника: %d",
+      "target": 2,
+      "targetMax": 3,
+      "reward": 150,
+      "weight": 2,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "ONLINE",
+      "title": "Провести на сервере %d ч без АФК",
+      "target": 3600,
+      "targetMax": 3600,
+      "reward": 100,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "CRATE",
+      "title": "Сдать на завод ящиков: %d",
+      "target": 2,
+      "targetMax": 4,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "WEED",
+      "title": "Разложить закладок: %d",
+      "target": 5,
+      "targetMax": 8,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "TRUCK",
+      "title": "Выполнить рейсов дальнобойщиком: %d",
+      "target": 2,
+      "targetMax": 3,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "KILL",
+      "title": "Убить бойцов противника: %d",
+      "target": 5,
+      "targetMax": 7,
+      "reward": 300,
+      "weight": 2,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "SHIFT",
+      "title": "Отработать %d смен на станках завода",
+      "target": 40,
+      "targetMax": 60,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "VEIN",
+      "title": "Добыть %d руды в жилах шахты",
+      "target": 40,
+      "targetMax": 60,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "HOLD",
+      "title": "Удержать сектор активного квадрата, раз: %d",
+      "target": 2,
+      "targetMax": 3,
+      "reward": 0,
+      "weight": 2,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "UGON",
+      "title": "Сдать угнанных машин: %d",
+      "target": 2,
+      "targetMax": 3,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "VEHICLE",
+      "title": "Уничтожить единицу вражеской техники",
+      "target": 1,
+      "targetMax": 1,
+      "reward": 700,
+      "weight": 2,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "NEUTRAL",
+      "title": "Сдать ящик конвоя, нейтральной поставки или сбитого Ми-8",
+      "target": 1,
+      "targetMax": 1,
+      "reward": 700,
+      "weight": 2,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "TRUCK",
+      "title": "Выполнить рейсов дальнобойщиком: %d",
+      "target": 5,
+      "targetMax": 7,
+      "reward": 700,
+      "weight": 1,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "KILL",
+      "title": "Убить бойцов противника: %d",
+      "target": 10,
+      "targetMax": 14,
+      "reward": 700,
+      "weight": 2,
+      "tier": 2,
+      "xp": 450
+    }
+  ],
+  "caseDropChance": 0.001,
+  "caseDropsPerDay": 1,
+  "caseDropGapMinutes": 20
+}

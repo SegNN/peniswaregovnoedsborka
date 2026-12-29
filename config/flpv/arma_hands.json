@@ -1,0 +1,16 @@
+{
+  "hipX": -0.035,
+  "hipY": 0.012,
+  "hipZ": 0.03,
+  "hipYaw": 1.5,
+  "lag": 0.012,
+  "lagMax": 6.0,
+  "spring": 9.0,
+  "lagRoll": 0.6,
+  "bobX": 0.01,
+  "bobY": 0.007,
+  "bobRoll": 1.2,
+  "strafeRoll": 1.6,
+  "breath": 0.0025,
+  "aimed": 0.25
+}

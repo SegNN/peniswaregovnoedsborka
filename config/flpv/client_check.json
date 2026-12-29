@@ -1,0 +1,22 @@
+{
+  "mode": "log",
+  "allowedHashes": [],
+  "bannedMods": [
+    "xray",
+    "forgehax",
+    "liquidbounce",
+    "rusherhack",
+    "meteor-client",
+    "wurst",
+    "aristois",
+    "impact",
+    "futureclient",
+    "nodus",
+    "huzuni",
+    "kamiblue",
+    "lambda",
+    "salhack"
+  ],
+  "requireReport": true,
+  "graceSeconds": 60
+}

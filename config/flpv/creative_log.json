@@ -1,0 +1,2139 @@
+{
+  "nextId": 6,
+  "sessions": [
+    {
+      "id": 1,
+      "uuid": "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+      "name": "folowersyt",
+      "start": 1798539840670,
+      "end": 1798540935356,
+      "how": "смена режима: spectator → creative",
+      "lines": [
+        {
+          "time": 1798539851738,
+          "kind": "take",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539852238,
+          "kind": "drop",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539858488,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798539865986,
+          "kind": "take",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798539865986,
+          "kind": "gone",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539868487,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798539877986,
+          "kind": "gone",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798539877986,
+          "kind": "take",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798539883486,
+          "kind": "take",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539883486,
+          "kind": "gone",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798539896737,
+          "kind": "take",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 2
+        },
+        {
+          "time": 1798539900486,
+          "kind": "take",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798539900737,
+          "kind": "gone",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798539900987,
+          "kind": "take",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798539916490,
+          "kind": "take",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539963489,
+          "kind": "take",
+          "item": "flpv:kit_cw_pouch_ru",
+          "name": "Противовес-подсумок с флагом России",
+          "count": 4
+        },
+        {
+          "time": 1798539963489,
+          "kind": "gone",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798539963738,
+          "kind": "take",
+          "item": "flpv:kit_patch_flag_ru",
+          "name": "Патч «Флаг России»",
+          "count": 4
+        },
+        {
+          "time": 1798539963738,
+          "kind": "gone",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798539964239,
+          "kind": "take",
+          "item": "fracturepoint:frontline_russian_backpack",
+          "name": "Тактический рюкзак России",
+          "count": 1
+        },
+        {
+          "time": 1798539964239,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798539985488,
+          "kind": "take",
+          "item": "flpv:kit_ghillie_vest_oak",
+          "name": "Гили на бронежилет, дубовые листья, мм-14",
+          "count": 1
+        },
+        {
+          "time": 1798539985988,
+          "kind": "gone",
+          "item": "flpv:kit_ghillie_vest_oak",
+          "name": "Гили на бронежилет, дубовые листья, мм-14",
+          "count": 1
+        },
+        {
+          "time": 1798539988487,
+          "kind": "take",
+          "item": "flpv:kit_cloak",
+          "name": "Накидка на бронежилет, емр «цифра»",
+          "count": 1
+        },
+        {
+          "time": 1798539992488,
+          "kind": "drop",
+          "item": "flpv:kit_cloak",
+          "name": "Накидка на бронежилет, емр «цифра»",
+          "count": 1
+        },
+        {
+          "time": 1798540001988,
+          "kind": "take",
+          "item": "flpv:kit_vest_korsar",
+          "name": "Бронежилет Корсар М3, мох",
+          "count": 2
+        },
+        {
+          "time": 1798540020737,
+          "kind": "take",
+          "item": "flpv:kit_helmet_fast_cover",
+          "name": "Шлем FAST в чехле, вудленд",
+          "count": 2
+        },
+        {
+          "time": 1798540051639,
+          "kind": "take",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798540051639,
+          "kind": "gone",
+          "item": "flpv:kit_cw_pouch_ru",
+          "name": "Противовес-подсумок с флагом России",
+          "count": 4
+        },
+        {
+          "time": 1798540051889,
+          "kind": "gone",
+          "item": "flpv:kit_patch_flag_ru",
+          "name": "Патч «Флаг России»",
+          "count": 4
+        },
+        {
+          "time": 1798540051889,
+          "kind": "take",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798540052637,
+          "kind": "gone",
+          "item": "fracturepoint:frontline_russian_backpack",
+          "name": "Тактический рюкзак России",
+          "count": 1
+        },
+        {
+          "time": 1798540052637,
+          "kind": "take",
+          "item": "allah:armor_smertnika",
+          "name": "Пояс смертника",
+          "count": 1
+        },
+        {
+          "time": 1798540091163,
+          "kind": "gone",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798540091163,
+          "kind": "take",
+          "item": "parcool:parcool_guide",
+          "name": "§bРуководство ПарКрута",
+          "count": 1
+        },
+        {
+          "time": 1798540092938,
+          "kind": "gone",
+          "item": "parcool:parcool_guide",
+          "name": "§bРуководство ПарКрута",
+          "count": 1
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "allah:armor_smertnika",
+          "name": "Пояс смертника",
+          "count": 1
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "flpv:kit_helmet_fast_cover",
+          "name": "Шлем FAST в чехле, вудленд",
+          "count": 2
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 3
+        },
+        {
+          "time": 1798540093438,
+          "kind": "gone",
+          "item": "flpv:kit_vest_korsar",
+          "name": "Бронежилет Корсар М3, мох",
+          "count": 2
+        },
+        {
+          "time": 1798540094687,
+          "kind": "take",
+          "item": "minecraft:oak_log",
+          "name": "Дубовое бревно",
+          "count": 64
+        },
+        {
+          "time": 1798540124938,
+          "kind": "take",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "AK47",
+          "count": 1
+        },
+        {
+          "time": 1798540187190,
+          "kind": "gone",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "AK47",
+          "count": 1
+        },
+        {
+          "time": 1798540187190,
+          "kind": "take",
+          "item": "mts:qmp_s.samokat_divan",
+          "name": "Electric Scooter M249",
+          "count": 1
+        },
+        {
+          "time": 1798540209086,
+          "kind": "take",
+          "item": "mts:qmp_s.fagot_trinoga",
+          "name": "Fagot Tripod",
+          "count": 1
+        },
+        {
+          "time": 1798540212340,
+          "kind": "take",
+          "item": "mts:qmp_s.ural4320",
+          "name": "Ural-4320 1977 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540212340,
+          "kind": "gone",
+          "item": "minecraft:oak_log",
+          "name": "Дубовое бревно",
+          "count": 64
+        },
+        {
+          "time": 1798540239587,
+          "kind": "take",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540239587,
+          "kind": "gone",
+          "item": "mts:qmp_s.samokat_divan",
+          "name": "Electric Scooter M249",
+          "count": 1
+        },
+        {
+          "time": 1798540305588,
+          "kind": "drop",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540323338,
+          "kind": "take",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540406839,
+          "kind": "gone",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540406839,
+          "kind": "take",
+          "item": "mts:qmp_d.bmd4_tracklink",
+          "name": "BMD tracks",
+          "count": 1
+        },
+        {
+          "time": 1798540419089,
+          "kind": "take",
+          "item": "mts:qmp_n.leopard2a5",
+          "name": "Leopard 2A5 1995 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540419089,
+          "kind": "gone",
+          "item": "mts:qmp_d.bmd4_tracklink",
+          "name": "BMD tracks",
+          "count": 1
+        },
+        {
+          "time": 1798540426340,
+          "kind": "take",
+          "item": "explosives:tm_62m",
+          "name": "Противотанковая мина ТМ-62М",
+          "count": 1
+        },
+        {
+          "time": 1798540495091,
+          "kind": "gone",
+          "item": "mts:qmp_n.leopard2a5",
+          "name": "Leopard 2A5 1995 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540495091,
+          "kind": "take",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798540502340,
+          "kind": "gone",
+          "item": "mts:qmp_s.ural4320",
+          "name": "Ural-4320 1977 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540502340,
+          "kind": "take",
+          "item": "mts:qmp_n.bredly",
+          "name": "M2A3 Bradley 2000 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540556090,
+          "kind": "take",
+          "item": "mts:qmp_n.humvee",
+          "name": "HMMWV M1167A1 1985 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540610592,
+          "kind": "take",
+          "item": "mts:qmp_n.tow",
+          "name": "BGM-71 ТOW",
+          "count": 1
+        },
+        {
+          "time": 1798540610592,
+          "kind": "gone",
+          "item": "mts:qmp_n.bredly",
+          "name": "M2A3 Bradley 2000 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540626840,
+          "kind": "gone",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798540626840,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798540628590,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798540628590,
+          "kind": "gone",
+          "item": "mts:qmp_s.fagot_trinoga",
+          "name": "Fagot Tripod",
+          "count": 1
+        },
+        {
+          "time": 1798540629340,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798540629340,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798540629589,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798540631590,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798540635591,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798540635591,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798540652341,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 2
+        },
+        {
+          "time": 1798540652341,
+          "kind": "take",
+          "item": "explosives:rgd_5",
+          "name": "Граната РГД-5",
+          "count": 1
+        },
+        {
+          "time": 1798540652842,
+          "kind": "take",
+          "item": "explosives:rgo",
+          "name": "Граната РГО",
+          "count": 1
+        },
+        {
+          "time": 1798540653340,
+          "kind": "gone",
+          "item": "mts:qmp_n.tow",
+          "name": "BGM-71 ТOW",
+          "count": 1
+        },
+        {
+          "time": 1798540653340,
+          "kind": "take",
+          "item": "explosives:rgn",
+          "name": "Граната РГН",
+          "count": 1
+        },
+        {
+          "time": 1798540653588,
+          "kind": "gone",
+          "item": "explosives:tm_62m",
+          "name": "Противотанковая мина ТМ-62М",
+          "count": 1
+        },
+        {
+          "time": 1798540653588,
+          "kind": "take",
+          "item": "explosives:m67",
+          "name": "Граната M67",
+          "count": 1
+        },
+        {
+          "time": 1798540654089,
+          "kind": "take",
+          "item": "explosives:l109a2",
+          "name": "Граната L109A2",
+          "count": 1
+        },
+        {
+          "time": 1798540654340,
+          "kind": "take",
+          "item": "explosives:dm51a3",
+          "name": "Граната DM51A3",
+          "count": 1
+        },
+        {
+          "time": 1798540654340,
+          "kind": "gone",
+          "item": "mts:qmp_n.humvee",
+          "name": "HMMWV M1167A1 1985 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798540654840,
+          "kind": "take",
+          "item": "explosives:f_1",
+          "name": "Граната Ф-1",
+          "count": 1
+        },
+        {
+          "time": 1798540655090,
+          "kind": "take",
+          "item": "explosives:tm_62m",
+          "name": "Противотанковая мина ТМ-62М",
+          "count": 1
+        },
+        {
+          "time": 1798540655590,
+          "kind": "take",
+          "item": "explosives:lepestok",
+          "name": "Мина ПФМ-1 Лепесток",
+          "count": 16
+        },
+        {
+          "time": 1798540656088,
+          "kind": "drop",
+          "item": "explosives:pmn_1",
+          "name": "Противопехотная мина ПМН-2",
+          "count": 1
+        },
+        {
+          "time": 1798540659840,
+          "kind": "drop",
+          "item": "explosives:rgd_5",
+          "name": "Граната РГД-5",
+          "count": 1
+        },
+        {
+          "time": 1798540664844,
+          "kind": "drop",
+          "item": "explosives:rgo",
+          "name": "Граната РГО",
+          "count": 1
+        },
+        {
+          "time": 1798540667842,
+          "kind": "drop",
+          "item": "explosives:rgn",
+          "name": "Граната РГН",
+          "count": 1
+        },
+        {
+          "time": 1798540671089,
+          "kind": "drop",
+          "item": "explosives:m67",
+          "name": "Граната M67",
+          "count": 1
+        },
+        {
+          "time": 1798540674590,
+          "kind": "drop",
+          "item": "explosives:l109a2",
+          "name": "Граната L109A2",
+          "count": 1
+        },
+        {
+          "time": 1798540677591,
+          "kind": "drop",
+          "item": "explosives:dm51a3",
+          "name": "Граната DM51A3",
+          "count": 1
+        },
+        {
+          "time": 1798540682090,
+          "kind": "drop",
+          "item": "explosives:f_1",
+          "name": "Граната Ф-1",
+          "count": 1
+        },
+        {
+          "time": 1798540687091,
+          "kind": "drop",
+          "item": "explosives:lepestok",
+          "name": "Мина ПФМ-1 Лепесток",
+          "count": 16
+        },
+        {
+          "time": 1798540721346,
+          "kind": "gone",
+          "item": "explosives:pmn_1",
+          "name": "Противопехотная мина ПМН-2",
+          "count": 1
+        },
+        {
+          "time": 1798540721346,
+          "kind": "gone",
+          "item": "explosives:tm_62m",
+          "name": "Противотанковая мина ТМ-62М",
+          "count": 1
+        },
+        {
+          "time": 1798540723589,
+          "kind": "drop",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798540723841,
+          "kind": "drop",
+          "item": "fullfud:shahed_136_slow",
+          "name": "Шахед-136 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540724091,
+          "kind": "drop",
+          "item": "fullfud:shahed_238",
+          "name": "Шахед-238 (белый)",
+          "count": 1
+        },
+        {
+          "time": 1798540724589,
+          "kind": "drop",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        },
+        {
+          "time": 1798540725089,
+          "kind": "drop",
+          "item": "fullfud:shahed_238_slow",
+          "name": "Шахед-238 (белый) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540725339,
+          "kind": "drop",
+          "item": "fullfud:shahed_238_black_slow",
+          "name": "Шахед-238 (чёрный) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540725590,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540726090,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_strike_x2",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540726338,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_strike",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540726840,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_whoop_x4",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540727090,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540727589,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_whoop",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540727840,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_x4",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540728342,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_x2",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540728588,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540729090,
+          "kind": "drop",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798540729841,
+          "kind": "drop",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798540731090,
+          "kind": "drop",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798540734842,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_slow",
+          "name": "Шахед-238 (белый) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540734842,
+          "kind": "take",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798540735089,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x2",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_x4",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_black_slow",
+          "name": "Шахед-238 (чёрный) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:shahed_238",
+          "name": "Шахед-238 (белый)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_x2",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:shahed_136_slow",
+          "name": "Шахед-136 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop_x4",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 2
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540737840,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540741340,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798540743340,
+          "kind": "take",
+          "item": "fullfud:fpv_drone",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540743846,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_x2",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540744340,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_x4",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540744589,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_whoop",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540745090,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540745590,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_whoop_x4",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540745840,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_strike",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540746340,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_strike_x2",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540746589,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540747339,
+          "kind": "drop",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540757440,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798540809241,
+          "kind": "take",
+          "item": "fullfud:fpv_battery",
+          "name": "Аккумулятор FPV (6S LiPo)",
+          "count": 2
+        },
+        {
+          "time": 1798540822241,
+          "kind": "take",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798540824741,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798540824741,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798540828991,
+          "kind": "take",
+          "item": "fullfud:fpv_battery",
+          "name": "Аккумулятор FPV (6S LiPo)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_x4",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_battery",
+          "name": "Аккумулятор FPV (6S LiPo)",
+          "count": 3
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_x2",
+          "name": "FPV-дрон (7 дюймов 6S, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop_x4",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x2",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798540831247,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x1)",
+          "count": 1
+        },
+        {
+          "time": 1798540836990,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798540927042,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "uuid": "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+      "name": "folowersyt",
+      "start": 1798540935418,
+      "end": 1798540935890,
+      "how": "смена режима: spectator → creative",
+      "lines": []
+    },
+    {
+      "id": 3,
+      "uuid": "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+      "name": "folowersyt",
+      "start": 1798540937530,
+      "end": 1798541892796,
+      "how": "смена режима: spectator → creative",
+      "lines": [
+        {
+          "time": 1798541019891,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798541051593,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 5
+        },
+        {
+          "time": 1798541054842,
+          "kind": "take",
+          "item": "fullfud:fpv_configurator",
+          "name": "FPV-конфигуратор",
+          "count": 1
+        },
+        {
+          "time": 1798541055341,
+          "kind": "take",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541058090,
+          "kind": "take",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798541060090,
+          "kind": "take",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541088340,
+          "kind": "take",
+          "item": "fullfud:shahed_136_slow",
+          "name": "Шахед-136 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798541088340,
+          "kind": "gone",
+          "item": "fullfud:shahed_136",
+          "name": "Шахед-136",
+          "count": 1
+        },
+        {
+          "time": 1798541091340,
+          "kind": "gone",
+          "item": "fullfud:shahed_136_slow",
+          "name": "Шахед-136 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798541091340,
+          "kind": "take",
+          "item": "fullfud:shahed_238_black_slow",
+          "name": "Шахед-238 (чёрный) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798541143840,
+          "kind": "take",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        },
+        {
+          "time": 1798541143840,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_black_slow",
+          "name": "Шахед-238 (чёрный) 0.5x скорости",
+          "count": 1
+        },
+        {
+          "time": 1798541152590,
+          "kind": "take",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 2
+        },
+        {
+          "time": 1798541154090,
+          "kind": "gone",
+          "item": "fullfud:fpv_configurator",
+          "name": "FPV-конфигуратор",
+          "count": 1
+        },
+        {
+          "time": 1798541154090,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541155340,
+          "kind": "take",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        },
+        {
+          "time": 1798541158840,
+          "kind": "gone",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541202090,
+          "kind": "take",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 2
+        },
+        {
+          "time": 1798541207840,
+          "kind": "gone",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 2
+        },
+        {
+          "time": 1798541207840,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 4
+        },
+        {
+          "time": 1798541207840,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541207840,
+          "kind": "gone",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541221090,
+          "kind": "take",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798541222590,
+          "kind": "take",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798541225590,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798541234840,
+          "kind": "take",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798541308747,
+          "kind": "drop",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798541317246,
+          "kind": "take",
+          "item": "minecraft:water_bucket",
+          "name": "Ведро воды",
+          "count": 1
+        },
+        {
+          "time": 1798541321740,
+          "kind": "take",
+          "item": "minecraft:sponge",
+          "name": "Губка",
+          "count": 1
+        },
+        {
+          "time": 1798541355738,
+          "kind": "take",
+          "item": "fullfud:fpv_configurator",
+          "name": "FPV-конфигуратор",
+          "count": 1
+        },
+        {
+          "time": 1798541358241,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798541369991,
+          "kind": "gone",
+          "item": "fullfud:fpv_configurator",
+          "name": "FPV-конфигуратор",
+          "count": 1
+        },
+        {
+          "time": 1798541371241,
+          "kind": "take",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541371241,
+          "kind": "gone",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798541371741,
+          "kind": "gone",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541371741,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798541371990,
+          "kind": "take",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541378490,
+          "kind": "gone",
+          "item": "fullfud:shahed_strike_planner",
+          "name": "Планшет удара Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798541378490,
+          "kind": "take",
+          "item": "fullfud:reb_emitter",
+          "name": "Излучатель РЭБ",
+          "count": 1
+        },
+        {
+          "time": 1798541383241,
+          "kind": "take",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 2
+        },
+        {
+          "time": 1798541383241,
+          "kind": "gone",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798541383241,
+          "kind": "gone",
+          "item": "fullfud:reb_emitter",
+          "name": "Излучатель РЭБ",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 2
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "minecraft:sponge",
+          "name": "Губка",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "minecraft:water_bucket",
+          "name": "Ведро воды",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798541390491,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_whoop_x2",
+          "name": "FPV-дрон (Tiny Whoop, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798541392490,
+          "kind": "take",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798541396242,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541397242,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798541458991,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 3
+        },
+        {
+          "time": 1798541519491,
+          "kind": "take",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541526990,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541528490,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541535740,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541536740,
+          "kind": "gone",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798541536740,
+          "kind": "gone",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541536740,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 3
+        },
+        {
+          "time": 1798541536740,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798541538991,
+          "kind": "take",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541540242,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541552243,
+          "kind": "gone",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541552243,
+          "kind": "take",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798541554245,
+          "kind": "take",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798541554245,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798541555742,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541591741,
+          "kind": "take",
+          "item": "parcool:grappling_hook",
+          "name": "Крюк-кошка",
+          "count": 1
+        },
+        {
+          "time": 1798541591741,
+          "kind": "gone",
+          "item": "fullfud:p1_sun",
+          "name": "Дрон-перехватчик P1-SUN",
+          "count": 1
+        },
+        {
+          "time": 1798541652744,
+          "kind": "take",
+          "item": "ivf:quad",
+          "name": "Квадроцикл",
+          "count": 1
+        },
+        {
+          "time": 1798541652744,
+          "kind": "gone",
+          "item": "parcool:grappling_hook",
+          "name": "Крюк-кошка",
+          "count": 1
+        },
+        {
+          "time": 1798541689492,
+          "kind": "take",
+          "item": "ivf:pitbike",
+          "name": "Питбайк 125",
+          "count": 1
+        },
+        {
+          "time": 1798541692745,
+          "kind": "gone",
+          "item": "ivf:quad",
+          "name": "Квадроцикл",
+          "count": 1
+        },
+        {
+          "time": 1798541692745,
+          "kind": "take",
+          "item": "minecraft:oak_stairs",
+          "name": "Дубовые ступеньки",
+          "count": 64
+        },
+        {
+          "time": 1798541794742,
+          "kind": "drop",
+          "item": "minecraft:spruce_trapdoor",
+          "name": "Еловый люк",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "uuid": "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+      "name": "folowersyt",
+      "start": 1798541894764,
+      "end": 1798541897549,
+      "how": "смена режима: survival → creative",
+      "lines": []
+    },
+    {
+      "id": 5,
+      "uuid": "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+      "name": "folowersyt",
+      "start": 1798541934182,
+      "end": 1798542826832,
+      "how": "смена режима: survival → creative",
+      "lines": [
+        {
+          "time": 1798541973495,
+          "kind": "gone",
+          "item": "minecraft:oak_stairs",
+          "name": "Дубовые ступеньки",
+          "count": 64
+        },
+        {
+          "time": 1798541973495,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798541974991,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798541974991,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_strike_x4",
+          "name": "FPV-дрон (7 дюймов 6S Strike, сигнал x4)",
+          "count": 1
+        },
+        {
+          "time": 1798541980742,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798541984747,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798541993991,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798542036493,
+          "kind": "take",
+          "item": "explosives:rgn",
+          "name": "Граната РГН",
+          "count": 2
+        },
+        {
+          "time": 1798542433593,
+          "kind": "take",
+          "item": "mts:qmp_n.ah1z",
+          "name": "AH-1Z Viper 2011 obr. [Dark]",
+          "count": 1
+        },
+        {
+          "time": 1798542433593,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798542525591,
+          "kind": "gone",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798542525591,
+          "kind": "take",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "Samula3",
+          "count": 1
+        },
+        {
+          "time": 1798542534343,
+          "kind": "gone",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "Samula3",
+          "count": 1
+        },
+        {
+          "time": 1798542536091,
+          "kind": "take",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "P90 MC",
+          "count": 1
+        },
+        {
+          "time": 1798542543094,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542543094,
+          "kind": "gone",
+          "item": "mts:qmp_n.ah1z",
+          "name": "AH-1Z Viper 2011 obr. [Dark]",
+          "count": 1
+        },
+        {
+          "time": 1798542543842,
+          "kind": "gone",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "P90 MC",
+          "count": 1
+        },
+        {
+          "time": 1798542543842,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542550591,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542550591,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542551841,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542554590,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542555841,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542555841,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542559091,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 2
+        },
+        {
+          "time": 1798542559091,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542559341,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542559341,
+          "kind": "gone",
+          "item": "ivf:pitbike",
+          "name": "Питбайк 125",
+          "count": 1
+        },
+        {
+          "time": 1798542559589,
+          "kind": "take",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542559589,
+          "kind": "gone",
+          "item": "explosives:rgn",
+          "name": "Граната РГН",
+          "count": 1
+        },
+        {
+          "time": 1798542561592,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542561592,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542564845,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542564845,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542567345,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542567345,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542569844,
+          "kind": "gone",
+          "item": "lrtactical:throwable",
+          "name": "C4 [WIP]",
+          "count": 1
+        },
+        {
+          "time": 1798542569844,
+          "kind": "take",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542572350,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 1
+        },
+        {
+          "time": 1798542585343,
+          "kind": "gone",
+          "item": "explosives:rgn",
+          "name": "Граната РГН",
+          "count": 1
+        },
+        {
+          "time": 1798542585343,
+          "kind": "gone",
+          "item": "lrtactical:detonator",
+          "name": "item.lrtactical.detonator",
+          "count": 4
+        },
+        {
+          "time": 1798542585343,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 3
+        },
+        {
+          "time": 1798542593342,
+          "kind": "take",
+          "item": "mts:qmp_s.samokat",
+          "name": "Electric Scooter",
+          "count": 1
+        },
+        {
+          "time": 1798542617093,
+          "kind": "take",
+          "item": "mts:qmp_s.fagot",
+          "name": "9K111 Fagot - 9P135",
+          "count": 1
+        },
+        {
+          "time": 1798542641595,
+          "kind": "gone",
+          "item": "mts:qmp_s.samokat",
+          "name": "Electric Scooter",
+          "count": 1
+        },
+        {
+          "time": 1798542641595,
+          "kind": "take",
+          "item": "mts:qmp_s.sprutb_base",
+          "name": "2A45M Sprut-B [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798542664341,
+          "kind": "gone",
+          "item": "mts:qmp_s.sprutb_base",
+          "name": "2A45M Sprut-B [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798542664341,
+          "kind": "take",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798542665090,
+          "kind": "gone",
+          "item": "mts:qmp_s.fagot",
+          "name": "9K111 Fagot - 9P135",
+          "count": 1
+        },
+        {
+          "time": 1798542665090,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798542676592,
+          "kind": "take",
+          "item": "minecraft:oak_log",
+          "name": "Дубовое бревно",
+          "count": 64
+        },
+        {
+          "time": 1798542682593,
+          "kind": "take",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798542684593,
+          "kind": "gone",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

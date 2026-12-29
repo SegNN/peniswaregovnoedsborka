@@ -1,0 +1,120 @@
+#Weapon and explosion camera shake strength, including handheld launchers. 0 disables it; 1 is the default. Gun and arm animation remains visible.
+#Range: 0.0 ~ 2.0
+weaponShake = 1.0
+#How strong the light of the vehicle headlights is on the ground and in the air (the beams): 1 is the default, 0.2 is faint, 2 is twice as strong.
+#Range: 0.2 ~ 2.0
+headlightStrength = 1.0
+#How strongly hot air (jet wakes, exhausts, hot engine decks, fires) makes what lies behind it shimmer: 0 turns the heat haze off, 1 is the default, 2 twice as strong.
+#Range: 0.0 ~ 2.0
+heatHaze = 1.0
+#Delay vehicle sounds by the distance to the listener, at 343 metres per second.
+soundPropagationDelay = true
+#Progressively absorb high frequencies of distant vehicle sounds using OpenAL EFX.
+distantSoundFilter = true
+#Show the hit panel (the replay of a shot at a vehicle) at the top left. Also a switch in the client settings of the vehicle menu.
+hitPanelVisible = true
+#Name what a click does (open the hatch, take the wheel, a seat and its role) beside the crosshair when looking at a vehicle. Also a switch on the client page of /ivf mode.
+vehicleActionHints = true
+#round 281: draw the vehicles beyond the loaded chunks on the land the Voxy mod draws.
+farVehicles = true
+#round 193: draw a player climbing into his seat, the own camera with him. Only the picture: he has his seat and its controls at once.
+boardingAnimation = true
+#Show the controls card for a few seconds the first time one takes a seat of each kind; closing it with its key turns this off (it can always be held up with its key).
+boardingHelp = true
+#The kinds of seat whose controls card was already shown once; it is not shown for them again.
+boardingHelpSeen = []
+
+[camera]
+	#Su-25 pilot head inertia and engine vibration. 0 disables it, 1 is the default. Does not change flight physics.
+	#Range: 0.0 ~ 2.0
+	pilotMotion = 1.0
+	#round 239: how far the head goes with the brakes and the throttle of a ground vehicle. 0 turns it off, 1 is the default. Never in a sight.
+	#Range: 0.0 ~ 2.0
+	bodyInertia = 1.0
+	#Distance of the third-person vehicle camera, as a multiple of the automatic one. The mouse wheel changes it while riding in third person.
+	#Range: 0.5 ~ 2.5
+	distance = 1.0
+	#Swing the third-person camera back behind a moving vehicle after the mouse has been still for a while.
+	autoRecenter = true
+	#Seconds without mouse movement before the camera swings back behind the vehicle.
+	#Range: 0.3 ~ 10.0
+	recenterDelay = 1.2
+	#Widen the field of view a little with speed in the chase view.
+	speedFov = true
+
+[audio]
+	#Volume of engines, starts, stops and doors, on top of the vanilla 'Friendly Creatures' slider.
+	#Range: 0.0 ~ 2.0
+	engineVolume = 1.0
+	#Volume of mounted weapons, hits and explosions, on top of the vanilla 'Players' slider.
+	#Range: 0.0 ~ 2.0
+	weaponVolume = 1.0
+	#round 154: hear the radio of other players' vehicles (the radio of one's own vehicle always plays). Its volume follows the vanilla 'Jukebox/Note Blocks' slider.
+	radioOthers = true
+	#round 168: volume of other players' vehicle radios, 0..1, on top of their own volume (the '- 60% +' under 'Other radios' on the radio panel).
+	#Range: 0.0 ~ 1.0
+	radioOthersVolume = 1.0
+	#round 168: the radio panel's presets 1-6 (a right click on a preset keeps what plays): station:NAME, a link or a YouTube link; empty = the server's station of that number.
+	radioPresets = ["", "", "", "", "", ""]
+
+[driverDashboard]
+	visible = true
+	#Physical pixels per dashboard pixel. Integer scales keep the font and stepped corners sharp; independent of Minecraft GUI scale.
+	#Range: 1 ~ 4
+	pixelScale = 2
+	#Allowed Values: BOTTOM_LEFT, BOTTOM_RIGHT, TOP_LEFT, TOP_RIGHT
+	corner = "BOTTOM_LEFT"
+	#Horizontal inset from the chosen screen corner, in physical pixels.
+	#Range: 0 ~ 2048
+	offsetX = 16
+	#Vertical inset in physical pixels. Bottom corners avoid the vanilla hotbar when their horizontal bounds overlap.
+	#Range: 0 ~ 2048
+	offsetY = 20
+
+[aircraft]
+	#While seated in an aircraft's crew station, the keys that have nothing to do with flying do nothing (inventory, drop, swap hands, hotbar and its wheel, pick block, sprint, advancements, other mods' gameplay keys). IVF's keys, movement, attack and use, sneak, chat, the player list, the screenshot, fullscreen and perspective keys and voice chat keys always work.
+	cockpitKeyGuard = true
+	#Keys that keep working in a crew station besides those: any piece of a key's name or category, any case, e.g. "radiomod" or "key.tacz.aim". Voice chat keys (voice, push to talk, mic, whisper, plasmovoice) need no entry.
+	cockpitKeysAllow = []
+	#How far the mouse moves an aircraft's stick when it is flown with the mouse (the Su-25, the helicopters): 1 is the default, 0.25 a quarter as far, 3 three times. The keyboard stick is not changed.
+	#Range: 0.25 ~ 3.0
+	mouseSensitivity = 1.0
+	#How smoothly an aircraft's stick follows the mouse: 0 at once, 0.5 the default (each aircraft's own lag, 0.05 s), 1 the smoothest (0.35 s lag). Does not change flight physics.
+	#Range: 0.0 ~ 1.0
+	mouseSmoothing = 0.5
+	#Aircraft with wings. ARCADE (default): War Thunder's arcade: the aircraft flies to the circle the mouse moves, banks and levels by itself, without the air's physics (no stall, no sway), and lands easily; W / S pitch, A / D roll, Shift / Ctrl throttle. SUPERB: as Superb Warfare: the mouse up / down pitches and sideways turns the aircraft by as much as it moved (a still mouse holds it), A / D roll (the wings level by themselves), W / S throttle (helicopters: climb / descend, Space hover). REALISTIC: the mouse is the stick, with the air's physics. K in the cockpit switches between them.
+	#Allowed Values: SUPERB, ARCADE, REALISTIC
+	flightMode = "ARCADE"
+	#Helicopters: SUPERB (default), ARCADE (the mouse sets a direction, the instructor flies onto it) or REALISTIC; K in their cockpit.
+	#Allowed Values: SUPERB, ARCADE, REALISTIC
+	helicopterFlightMode = "SUPERB"
+	#The Mi-8 (round 268): ARCADE (default): the nose goes to the circle the mouse moves, W / S fly there and brake, A / D sideways, Space / Ctrl up and down, hands off it hangs. SUPERB and REALISTIC as for the other helicopters; K in its cockpit.
+	#Allowed Values: SUPERB, ARCADE, REALISTIC
+	mi8FlightMode = "ARCADE"
+	#Kept by the mod: the flight modes were last set for this round.
+	#Range: 0 ~ 10000
+	flightRevision = 218
+	#ARCADE: how softly the aircraft follows the circle, seconds (0 at once).
+	#Range: 0.0 ~ 0.6
+	arcadeAimSmoothing = 0.15
+	#ARCADE: the mouse from the cockpit (first person), times the aim's sensitivity.
+	#Range: 0.2 ~ 2.0
+	arcadeCockpitSensitivity = 0.6
+	#SUPERB: how far the mouse turns the aircraft's nose, 1 = as far as it would turn the view.
+	#Range: 0.25 ~ 3.0
+	superbMouseSensitivity = 1.0
+	#ARCADE: how fast the mouse moves the aim, 1 as the view's own turn.
+	#Range: 0.25 ~ 3.0
+	arcadeAimSensitivity = 1.0
+	#ARCADE: the g the instructor pulls at most in a fixed-wing aircraft.
+	#Range: 3.0 ~ 8.0
+	arcadeGLimit = 6.0
+	#In the Su-25 and the F-16: a line over the hotbar that says what to do next and with which key (the start, the take-off, the gear, the weapons), and the weapons panel.
+	flightHints = true
+	#How the mouse flies the Su-25 and the F-16 (the mouse mode key, M, changes it): 0 aim, the aircraft flies where the mouse points; 1 cursor, it turns toward the cursor and flies level with it in the middle; 2 the mouse looks round, the arrows fly; 3 the mouse is the stick.
+	#Range: 0 ~ 3
+	planeMouseMode = 0
+	#The aeroplanes' key layout the keys were last moved to (1: W/S throttle, A/D pedals, F engines, Space brakes, E eject held, R weapon, Q flares). Each key still on its old default is moved once; set 0 to do it again.
+	#Range: 0 ~ 99
+	aircraftKeyLayout = 2
+

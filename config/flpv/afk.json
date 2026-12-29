@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "afkMinutes": 5,
+  "kickMinutes": 30
+}

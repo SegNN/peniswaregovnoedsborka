@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "body": true,
+  "lens": true,
+  "distortion": 0.1,
+  "smoothAim": true,
+  "runSway": true,
+  "recoil": 1.4,
+  "recoilYaw": 1.2,
+  "kick": 1.0
+}

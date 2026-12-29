@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "fpv": 0.5,
+  "shahed": 9.0,
+  "shahed238": 15.0,
+  "geran5": 21.0,
+  "flamingo": 30.0,
+  "rpg26": 1.0,
+  "damageFalloff": true,
+  "damageRadiusFactor": 1.0,
+  "damageMax": 540.0,
+  "maxBlocks": 1500,
+  "sizeFactor": 3.0,
+  "fpvDamageFactor": 1.5,
+  "zoneDamageFactor": 1.5,
+  "breakEverywhere": true,
+  "ivfShellsBreak": true,
+  "throughWalls": true,
+  "skipModBlocks": true,
+  "droneCrafting": false,
+  "blockSizeFactor": 1.5,
+  "fpvBlockTnt": 0.25
+}

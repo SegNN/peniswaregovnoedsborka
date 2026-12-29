@@ -1,0 +1,36 @@
+{
+  "version": 6,
+  "config": {
+    "enabled": true,
+    "minutes": 30,
+    "unloadSeconds": 120,
+    "loadSeconds": 60,
+    "loadRadius": 7.0,
+    "truckReach": 25.0,
+    "tierDistances": [
+      1500,
+      2500
+    ],
+    "tierDollars": [
+      200,
+      450,
+      700
+    ],
+    "hourCap": 1800,
+    "routeCooldownMinutes": 35,
+    "lbMultiplier": 1.3,
+    "materials": 5,
+    "lostSeconds": 90,
+    "standSpeed": 0.15,
+    "driverReach": 32.0,
+    "models": [
+      "ural4320",
+      "m939",
+      "kamaz4350"
+    ]
+  },
+  "zones": {},
+  "orders": {},
+  "routeCd": {},
+  "hour": {}
+}

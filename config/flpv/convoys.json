@@ -1,0 +1,51 @@
+{
+  "version": 11,
+  "enabled": true,
+  "ttlMinutes": 40,
+  "activeRadius": 256,
+  "idleSeconds": 300,
+  "vehicleGap": 3.0,
+  "stalledMinutes": 10,
+  "blockedLeaveMinutes": 5,
+  "maxAlivePerSide": 4,
+  "waitMinutes": 60,
+  "reboardSeconds": 30,
+  "materializeRadius": 256,
+  "dematerializeRadius": 320,
+  "dematerializeSeconds": 60,
+  "virtualSpeed": 10.0,
+  "crateRewardDollars": 400,
+  "crateRewardMaterials": 200,
+  "crateExtraGunKindsMin": 2,
+  "crateExtraGunKindsMax": 4,
+  "crateCigarettesMin": 40,
+  "crateCigarettesMax": 80,
+  "sides": {
+    "usa": {
+      "enabled": true,
+      "intervalHours": 2.0,
+      "classes": [],
+      "spawns": []
+    },
+    "isil": {
+      "enabled": true,
+      "intervalHours": 2.0,
+      "classes": [],
+      "spawns": []
+    }
+  },
+  "escortEnabled": true,
+  "escortDetectRadius": 100,
+  "escortOrbitMin": 25,
+  "escortOrbitMax": 60,
+  "escortJinkSeconds": 4.0,
+  "escortRetreatExtra": 40,
+  "escortLoseSeconds": 8,
+  "radiiFollowView": true,
+  "visibleMargin": 64,
+  "dematerializeHysteresis": 64,
+  "stagedMaterialize": true,
+  "zoneHandOver": true,
+  "materializeRetrySeconds": 1,
+  "watchChunks": true
+}

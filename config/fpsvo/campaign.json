@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "enabled": true,
+  "battleWin": 3,
+  "perSquare": 1,
+  "keyCells": {},
+  "tallyHour": 0,
+  "phase4Factor": 2,
+  "barNote": true,
+  "fpExchange": true
+}

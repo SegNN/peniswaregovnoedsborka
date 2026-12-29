@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "enabled": true,
+  "driverNeedsLicence": true,
+  "aircraftNeedsLicence": true,
+  "heavyOnlyTb": true,
+  "aircraftOnlyVs": true,
+  "limitRemovalAllowsAircraft": true,
+  "donorHasVehicleLicences": true,
+  "weaponNeedsLicence": true,
+  "trainingZoneExempt": true,
+  "unitJoinNeedsWeapon": true,
+  "tbJoinNeedsDriving": true,
+  "dayOnePrice": 50,
+  "price": 250,
+  "dayOneHours": 12
+}

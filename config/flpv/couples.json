@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "enabled": true,
+  "onlyManAndWoman": false,
+  "askReach": 6.0,
+  "askSeconds": 60,
+  "askAgainSeconds": 30,
+  "weddingPrice": 5000,
+  "ringNeeded": true,
+  "markOverHead": true,
+  "weddingInChat": true,
+  "hugReach": 2.0,
+  "hugPauseSeconds": 4,
+  "carryReach": 3.0,
+  "carrySpeed": 0.7
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "fullRepairMinutes": 30,
+    "materialsPerPercent": 10,
+    "hpPerLostPercent": 5.0,
+    "configVersion": 108,
+    "oilAmount": 38,
+    "oilIntervalSeconds": 900,
+    "oilStoreCap": 3000,
+    "oilDailyCap": 10000,
+    "oilMaxWaitingCrates": 6,
+    "serveRadius": 96,
+    "captureBlocksPerTick": 120000,
+    "checkBlocksPerTick": 5000,
+    "restoreBlocksPerTick": 300
+  },
+  "zones": {
+    "test_factory": {
+      "id": "test_factory",
+      "hp": 100.0,
+      "structureBlocks": 0,
+      "snapshotBlocks": 2504,
+      "captured": true,
+      "lostStructure": 0,
+      "lostAll": 0,
+      "funded": 0.0,
+      "lastRepairMs": 1798542826341,
+      "lastPayer": "",
+      "stock": 0,
+      "lastProduceMs": 0,
+      "dayStartMs": 0,
+      "dayProduced": 0,
+      "hasPoint": true,
+      "px": -138.87022579742725,
+      "py": 173.0,
+      "pz": -87.91967166240461
+    }
+  }
+}

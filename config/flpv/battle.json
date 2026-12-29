@@ -1,0 +1,23 @@
+{
+  "enabled": false,
+  "version": 7,
+  "killCoins": 0.2,
+  "vehicleKillCoins": 1.0,
+  "sectorCoins": 0.03,
+  "captureCoins": 0,
+  "holdCoins": 0,
+  "holdSeconds": 300,
+  "vehicleLight": 15,
+  "vehicleHeavy": 15,
+  "vehicleAir": 15,
+  "weaponCoins": 10,
+  "ammoPackCoins": 1,
+  "armorCoins": 5,
+  "factoryFromDay": 3,
+  "supplierPaysBattle": false,
+  "drone": 8,
+  "antiTank": 8,
+  "weaponDollarsPerCoin": 1500,
+  "payoutFactor": 1.0,
+  "resetAllPending": false
+}

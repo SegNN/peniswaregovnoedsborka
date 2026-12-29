@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "enabled": true,
+  "prizeCoins": 25,
+  "killsPerVictim": 3,
+  "shown": 5
+}

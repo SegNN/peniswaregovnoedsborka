@@ -1,0 +1,12 @@
+
+[suppression]
+	#Camera shake intensity multiplier (0.0-3.0)
+	#Range: 0.0 ~ 3.0
+	shakeIntensity = 1.0
+	#Camera shake speed (frequency of shakes)
+	#Range: 0.0 ~ 3.0
+	shakeSpeed = 1.0
+	#Suppression decay per tick (how fast the effect fades)
+	#Range: 0.001 ~ 0.2
+	decayRate = 0.015
+

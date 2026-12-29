@@ -1,0 +1,30 @@
+
+#Corpse Settings
+[corpse]
+	#When a player dies, freeze their ragdoll into a lootable corpse holding their inventory.
+	#Requires this mod on both the server and client (or singleplayer). Ignored on vanilla servers.
+	enableCorpses = true
+	#How long a corpse lasts before expiring, in ticks. On expiry it drops its remaining items.
+	#Default 24000 = 1 Minecraft day.
+	#Range: 1200 ~ 2400000
+	corpseExpiryTicks = 24000
+	#Max ticks to wait for the client to report its ragdoll settling before the corpse is
+	#frozen flat at the death position anyway. Safety net so inventory is never stuck. Default 600 = 30s.
+	#Range: 20 ~ 6000
+	corpseSettleTimeoutTicks = 600
+	#Store the experience that would have dropped inside the corpse and return it when looted.
+	corpseStoreXp = true
+	#Give the player a Corpse Compass when they respawn that points to their most recent corpse.
+	#Right-clicking it opens a locator screen. Only applies while corpses are enabled.
+	enableCorpseCompass = true
+
+#Compatibility with other mods. Each section is ignored unless that mod is installed.
+[compat]
+
+	#Rummage. When it is installed a corpse's slots start hidden and are revealed one at a time
+	#by hovering them; Take All and Swap stay locked until the whole corpse is identified.
+	[compat.rummage]
+		#Require rummaging your own corpse. Off by default, so returning to your own body lets you
+		#loot it straight away instead of waiting through the loot identification.
+		ownBody = false
+

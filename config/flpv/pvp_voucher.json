@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "amount": 150,
+  "playHours": 4,
+  "realHours": 12,
+  "afkMinutes": 5
+}

@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "dollars": false,
+  "coalesceSeconds": 5,
+  "maxBackoffSeconds": 300
+}

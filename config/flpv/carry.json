@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "enabled": true,
+  "guns": 2,
+  "launchers": 2,
+  "bandages": 20,
+  "launchersPerSize": 1,
+  "bandagesPerSize": 10
+}

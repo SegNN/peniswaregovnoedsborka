@@ -1,0 +1,234 @@
+[
+  {
+    "id": "american_flag_patch",
+    "texture": "american_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "urban_american_flag_patch",
+    "texture": "urban_american_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "austrian_flag_patch",
+    "texture": "austrian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "belgian_flag_patch",
+    "texture": "belgian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "belorussian_flag_patch",
+    "texture": "belorussian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "british_flag_patch",
+    "texture": "british_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "chinese_flag_patch",
+    "texture": "chinese_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "egyptian_flag_patch",
+    "texture": "egyptian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "french_flag_patch",
+    "texture": "french_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "german_flag_patch",
+    "texture": "german_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "italian_flag_patch",
+    "texture": "italian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "japanese_flag_patch",
+    "texture": "japanese_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "pakistani_flag_patch",
+    "texture": "pakistani_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "polish_flag_patch",
+    "texture": "polish_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "russian_flag_patch",
+    "texture": "russian_flag_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.22
+  },
+  {
+    "id": "new_york_patch",
+    "texture": "new_york_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "battle_scarred_patch",
+    "texture": "battle_scarred_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "centurion_patch",
+    "texture": "centurion_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "covenant_patch",
+    "texture": "covenant_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "crimson_patch",
+    "texture": "crimson_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "crown_patch",
+    "texture": "crown_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "kill_joy_patch",
+    "texture": "kill_joy_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "omicron_patch",
+    "texture": "omicron_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "operative_patch",
+    "texture": "operative_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "praetorian_patch",
+    "texture": "praetorian_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "stalwart_patch",
+    "texture": "stalwart_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "titan_patch",
+    "texture": "titan_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "titan_ii_patch",
+    "texture": "titan_ii_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.16,
+    "scale": 0.24
+  },
+  {
+    "id": "patches_adjuster_debug_patch",
+    "texture": "patches_adjuster_debug_patch.png",
+    "slot": "chest",
+    "profile": "default_chest",
+    "offsetY": 0.18,
+    "scale": 0.26
+  }
+]

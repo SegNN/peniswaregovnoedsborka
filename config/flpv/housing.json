@@ -1,0 +1,436 @@
+{
+  "version": 5,
+  "enabled": true,
+  "price": 1000,
+  "days": 3,
+  "dayPrice": 0,
+  "newcomerHours": 0,
+  "maxPrepaidDays": 15,
+  "graceHours": 24,
+  "maxTrusted": 8,
+  "breakMapBlocks": false,
+  "npcReach": 8.0,
+  "digDown": 10,
+  "buildUp": 10,
+  "transferMinutes": 10,
+  "areas": [],
+  "shop": [
+    {
+      "cat": 0,
+      "item": "flpv:pickaxe",
+      "count": 1,
+      "dollars": 400,
+      "label": "Квартирная кирка",
+      "nbt": "{Unbreakable:1b,flpv_apt_pick:1b,display:{Name:\u0027{\"text\":\"Квартирная кирка\",\"color\":\"gold\",\"italic\":false}\u0027,Lore:[\u0027{\"text\":\"Для сноса блоков в своём жилом чанке\",\"color\":\"gray\",\"italic\":false}\u0027]}}"
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:oak_planks",
+      "count": 16,
+      "dollars": 300,
+      "label": "Доски дуба",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:dark_oak_planks",
+      "count": 16,
+      "dollars": 300,
+      "label": "Доски тёмного дуба",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:stone_bricks",
+      "count": 16,
+      "dollars": 300,
+      "label": "Каменный кирпич",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:bricks",
+      "count": 16,
+      "dollars": 350,
+      "label": "Кирпич",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:white_concrete",
+      "count": 16,
+      "dollars": 400,
+      "label": "Бетон белый",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:gray_concrete",
+      "count": 16,
+      "dollars": 400,
+      "label": "Бетон серый",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:smooth_quartz",
+      "count": 16,
+      "dollars": 500,
+      "label": "Кварц гладкий",
+      "nbt": ""
+    },
+    {
+      "cat": 0,
+      "item": "minecraft:glass",
+      "count": 16,
+      "dollars": 350,
+      "label": "Стекло",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:chest",
+      "count": 16,
+      "dollars": 350,
+      "label": "Сундук",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:barrel",
+      "count": 16,
+      "dollars": 300,
+      "label": "Бочка",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:white_bed",
+      "count": 16,
+      "dollars": 450,
+      "label": "Кровать",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:oak_stairs",
+      "count": 16,
+      "dollars": 300,
+      "label": "Стулья (ступени)",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:oak_slab",
+      "count": 16,
+      "dollars": 300,
+      "label": "Столешница (плиты)",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:bookshelf",
+      "count": 16,
+      "dollars": 550,
+      "label": "Книжная полка",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:crafting_table",
+      "count": 16,
+      "dollars": 350,
+      "label": "Верстак",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:oak_door",
+      "count": 16,
+      "dollars": 400,
+      "label": "Дверь",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:oak_trapdoor",
+      "count": 16,
+      "dollars": 400,
+      "label": "Люк",
+      "nbt": ""
+    },
+    {
+      "cat": 1,
+      "item": "minecraft:lever",
+      "count": 16,
+      "dollars": 300,
+      "label": "Рычаг",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:lantern",
+      "count": 16,
+      "dollars": 450,
+      "label": "Фонарь",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:soul_lantern",
+      "count": 16,
+      "dollars": 450,
+      "label": "Фонарь синий",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:torch",
+      "count": 16,
+      "dollars": 300,
+      "label": "Факел",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:sea_lantern",
+      "count": 16,
+      "dollars": 550,
+      "label": "Морской фонарь",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:glowstone",
+      "count": 16,
+      "dollars": 550,
+      "label": "Светокамень",
+      "nbt": ""
+    },
+    {
+      "cat": 2,
+      "item": "minecraft:end_rod",
+      "count": 16,
+      "dollars": 600,
+      "label": "Световой стержень",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:white_carpet",
+      "count": 16,
+      "dollars": 300,
+      "label": "Ковёр белый",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:red_carpet",
+      "count": 16,
+      "dollars": 300,
+      "label": "Ковёр красный",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:flower_pot",
+      "count": 16,
+      "dollars": 350,
+      "label": "Цветочный горшок",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:poppy",
+      "count": 16,
+      "dollars": 300,
+      "label": "Мак",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:painting",
+      "count": 16,
+      "dollars": 450,
+      "label": "Картина",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:item_frame",
+      "count": 16,
+      "dollars": 400,
+      "label": "Рамка",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:armor_stand",
+      "count": 16,
+      "dollars": 500,
+      "label": "Стойка для брони",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "minecraft:white_candle",
+      "count": 16,
+      "dollars": 400,
+      "label": "Свечи",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_tree_big",
+      "count": 1,
+      "dollars": 700,
+      "label": "Большая ёлка",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_tree",
+      "count": 1,
+      "dollars": 300,
+      "label": "Ёлка",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_tree_small",
+      "count": 1,
+      "dollars": 120,
+      "label": "Ёлочка в горшке",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_gift_green",
+      "count": 1,
+      "dollars": 60,
+      "label": "Подарок зелёный",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_gift_red",
+      "count": 1,
+      "dollars": 45,
+      "label": "Подарок красный",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_gift_blue",
+      "count": 1,
+      "dollars": 40,
+      "label": "Подарок синий",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_gift_pile",
+      "count": 1,
+      "dollars": 140,
+      "label": "Гора подарков",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_snowman",
+      "count": 1,
+      "dollars": 180,
+      "label": "Снеговик",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_wreath",
+      "count": 1,
+      "dollars": 90,
+      "label": "Новогодний венок",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_icicles",
+      "count": 4,
+      "dollars": 100,
+      "label": "Огни-сосульки",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_garland_lights",
+      "count": 2,
+      "dollars": 120,
+      "label": "Гирлянда с огнями",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_garland_stars",
+      "count": 2,
+      "dollars": 140,
+      "label": "Гирлянда со звёздами",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_garland_tinsel",
+      "count": 2,
+      "dollars": 80,
+      "label": "Мишура",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_swag",
+      "count": 3,
+      "dollars": 150,
+      "label": "Ветка на окно",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_tree_pot",
+      "count": 1,
+      "dollars": 140,
+      "label": "Ёлочка в белом кашпо",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_houses",
+      "count": 1,
+      "dollars": 160,
+      "label": "Домики со светом",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_candle",
+      "count": 2,
+      "dollars": 50,
+      "label": "Свеча в стакане",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_nutcracker",
+      "count": 1,
+      "dollars": 150,
+      "label": "Щелкунчик",
+      "nbt": ""
+    },
+    {
+      "cat": 3,
+      "item": "flpv:decor_berries",
+      "count": 1,
+      "dollars": 70,
+      "label": "Ваза с ягодами",
+      "nbt": ""
+    }
+  ],
+  "decor": 19
+}

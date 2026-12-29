@@ -1,0 +1,21 @@
+{
+  "minStake": 10,
+  "maxStake": 1000000,
+  "minStakeFp": 10,
+  "maxStakeFp": 1000,
+  "rakePercent": 5,
+  "rakePercentFp": 5,
+  "countdownSeconds": 30,
+  "spinSeconds": 9,
+  "resultSeconds": 7,
+  "refundMinutes": 10,
+  "maxPlayers": 24,
+  "lockSeconds": 3,
+  "balanceCap": 4000000000000,
+  "botsEnabled": true,
+  "botIntervalMinutes": 10,
+  "botMin": 2,
+  "botMax": 4,
+  "botStakeMin": 10,
+  "botStakeMax": 100
+}

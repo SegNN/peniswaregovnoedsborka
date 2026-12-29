@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "autoRestore": true,
+  "hour": 4,
+  "minute": 0,
+  "blocksPerTick": 1500,
+  "maxEntries": 1500000
+}

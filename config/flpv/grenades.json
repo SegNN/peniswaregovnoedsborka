@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "centerDamage": 26.0,
+  "killRadiusCap": 3.5,
+  "reachCap": 12.0,
+  "beyondCapShare": 0.15,
+  "shrapnelScale": 0.7
+}

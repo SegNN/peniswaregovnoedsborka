@@ -1,0 +1,15 @@
+
+#Client-side downed presentation
+[downedView]
+	#Hide the HUD, chat, and your first-person arm and held item while you are
+	#knocked down, so nothing but the eyelid overlay is on screen.
+	#Purely visual and local to you.
+	hideHudWhenDowned = true
+	#Let Ragdollified push the downed camera out of blocks it ends up inside.
+	#On, a head resting in the floor stops the world rendering through the edges
+	#of the screen, but the search that finds the clear spot is redone from
+	#scratch every frame, so a body sliding along the ground can make the view pop
+	#between escape directions. Turn this off to trade that popping for occasional
+	#see-through terrain.
+	cameraAvoidBlocks = true
+

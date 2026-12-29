@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "config": {
+    "priceLight": 650,
+    "priceMedium": 650,
+    "priceHeavy": 650,
+    "days": 3,
+    "maxActive": 2,
+    "cooldownMinutes": 30,
+    "radius": 8
+  },
+  "last": {},
+  "purge": []
+}

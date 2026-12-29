@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "enabled": false,
+  "longPollWaitSeconds": 25,
+  "maxShowPerSecond": 5,
+  "freshMinutes": 30,
+  "logEverySeconds": 300
+}

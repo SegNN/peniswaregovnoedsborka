@@ -1,0 +1,13 @@
+# fpcompat: клавиши модов, разведённые с общих кнопок. Удалите файл, чтобы проверить ещё раз.
+layout=1
+iris.keybind.reload -> key.keyboard.unknown
+iris.keybind.toggleShaders -> key.keyboard.unknown
+iris.keybind.shaderPackSelection -> key.keyboard.unknown
+key.emotecraft.fastchoose -> key.keyboard.unknown
+key.ivf_helicopter.cyclic_forward -> key.keyboard.up
+key.ivf_helicopter.cyclic_aft -> key.keyboard.down
+key.ivf_helicopter.cyclic_left -> key.keyboard.left
+key.ivf_helicopter.cyclic_right -> key.keyboard.right
+axiom.keybind.toggle_replace_mode_cap -> key.keyboard.unknown
+key.tacz_mechanics.lean_left -> key.keyboard.unknown
+key.tacz_mechanics.lean_right -> key.keyboard.unknown

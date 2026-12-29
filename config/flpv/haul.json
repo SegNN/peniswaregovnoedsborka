@@ -1,0 +1,98 @@
+{
+  "tierMaterials": [
+    100,
+    250,
+    500
+  ],
+  "dollarsPerMaterial": 3,
+  "haulerSharePercent": 50,
+  "deliverDollars": [
+    3,
+    6,
+    9
+  ],
+  "deliverMaterials": [
+    1,
+    2,
+    3
+  ],
+  "deliverFactionMaterials": [
+    1,
+    2,
+    3
+  ],
+  "crateHourlyCap": 300,
+  "materialDollars": 5,
+  "jobIncomeFactor": 0.9,
+  "crateRewardFactor": 23.4,
+  "machineIncomeFactor": 1.2,
+  "earnMoneyFactor": 1.0,
+  "earnMaterialFactor": 1.5,
+  "version": 19,
+  "hackDifficulty": 2.0513,
+  "hackEnemyTerritoryFactor": 2.0,
+  "crateHackCooldownSeconds": 45,
+  "hackRoundsOwner": 7,
+  "hackRoundsNeutral": 7,
+  "hackRoundsEnemy": 10,
+  "hackRoundsEnemyEasier": 7,
+  "hackMarkEnemySeconds": 20,
+  "hackMarkNeutralSeconds": 5,
+  "hackLivesOwner": 3,
+  "hackLivesNeutral": 3,
+  "hackLivesEnemy": 2,
+  "hackSpeedOwner": 230.0,
+  "hackSpeedNeutral": 250.0,
+  "hackSpeedEnemy": 270.0,
+  "hackSpeedGrowth": 0.06,
+  "hackStartWidthOwner": 46.0,
+  "hackStartWidthNeutral": 42.0,
+  "hackStartWidthEnemy": 38.0,
+  "hackShrinkOwner": 3.0,
+  "hackShrinkNeutral": 3.0,
+  "hackShrinkEnemy": 2.5,
+  "hackMinWidth": 12.0,
+  "hackCooldownSeconds": 6,
+  "loadSeconds": 2.5,
+  "dropSeconds": 1.5,
+  "pickupReach": 3.5,
+  "pickupCooldownSeconds": 2,
+  "maxTruckSpeed": 0.1,
+  "enemyHackFromHourMsk": 14,
+  "enemyHackToHourMsk": 20,
+  "enemyHackAnytime": false,
+  "carrySlowness": 1,
+  "maxCratesPerTruck": 20,
+  "crateUnits": [
+    1,
+    2,
+    4
+  ],
+  "bedClasses": [
+    {
+      "minLength": 3.0,
+      "units": 40,
+      "maxCrates": 20,
+      "width": 2.2
+    },
+    {
+      "minLength": 0.8,
+      "units": 4,
+      "maxCrates": 4,
+      "width": 1.4
+    }
+  ],
+  "truckReach": 8.0,
+  "deliverRadius": 24.0,
+  "maxCratesPerTake": 8,
+  "maxCratesInWorld": 300,
+  "lootRespawnSeconds": 600,
+  "cargoVehicleKeys": [
+    "ural",
+    "4320",
+    "урал"
+  ],
+  "bedY": 1.19,
+  "bedFront": -0.1,
+  "bedBack": -4.7
+}

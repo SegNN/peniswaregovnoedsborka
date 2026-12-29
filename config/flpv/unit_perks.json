@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "enabled": true,
+  "vsKillPlayer": 50,
+  "vsKillVehicle": 100,
+  "tbVehicleLight": 35,
+  "tbVehicleHeavy": 60,
+  "industryHit": 25,
+  "industryHitHourlyCap": 500,
+  "industryHitGapMs": 1500,
+  "killRepeatMs": 120000,
+  "sbBattleMultiplier": 1.3,
+  "sbSquareBonus": 20,
+  "sbSquareMinSeconds": 60,
+  "vpDroneFpv": 20,
+  "vpDroneShahed": 40,
+  "vpDroneMissile": 60,
+  "vpDroneHourlyCap": 600,
+  "sbFpvKillPerson": 10,
+  "sbFpvKillVehicle": 20,
+  "sbFpvWindowSeconds": 300,
+  "rbHackEasier": 2.0,
+  "lbWorkMultiplier": 1.3,
+  "lbMineCapMultiplier": 1.3,
+  "lbRepairFaster": 1.3,
+  "lbRepairCheaper": 1.3,
+  "droneUnits": [
+    "VS",
+    "RB"
+  ],
+  "sniperSupplierUnits": [
+    "RB"
+  ],
+  "suppressorSupplierUnits": [
+    "RB"
+  ],
+  "scopeSupplierUnits": [
+    "RB"
+  ],
+  "sniperFactoryDeniedUnits": [
+    "SB"
+  ],
+  "warehouseTakeUnits": [
+    "LB"
+  ],
+  "cuffsUnits": [
+    "VP"
+  ],
+  "sniperWords": [
+    "sniper",
+    "awm",
+    "awp",
+    "m700",
+    "m24",
+    "svd",
+    "dragunov",
+    "mosin",
+    "kar98",
+    "m82",
+    "m107",
+    "barrett",
+    "m40",
+    "l96"
+  ],
+  "suppressorWords": [
+    "silencer",
+    "suppressor"
+  ],
+  "scopeWords": [
+    "scope_",
+    "thermal",
+    "nightvision",
+    "night_vision"
+  ]
+}

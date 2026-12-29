@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "enabled": true,
+  "count": 5,
+  "burnMinutes": 30,
+  "cooldownMinutes": 60,
+  "power": 4,
+  "minY": 52,
+  "maxY": 56,
+  "zoneMargin": 32,
+  "minSpacing": 200,
+  "skipOwnedSquares": true,
+  "attempts": 600
+}

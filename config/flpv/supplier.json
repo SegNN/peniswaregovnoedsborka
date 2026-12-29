@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "deliveryDelaySeconds": 180,
+  "maxItemsPerOrder": 30,
+  "maxLinesPerOrder": 12,
+  "maxQtyPerLine": 20,
+  "maxActivePerBuyer": 3,
+  "orderCooldownSeconds": 3,
+  "enemyVisibleSeconds": 30,
+  "enemyCycleSeconds": 180,
+  "groundFallbackAfterSeconds": 300,
+  "giveUpAfterSeconds": 900,
+  "neutralDropHours": 3,
+  "dropFrom": "B3",
+  "dropTo": "G6",
+  "blockGunsOutsideTree": true
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "price": 150,
+  "cooldownSeconds": 120,
+  "combatSeconds": 20,
+  "npcReach": 6.0,
+  "nextId": 1,
+  "points": []
+}

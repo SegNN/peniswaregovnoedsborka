@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "title": "FRONTPOLE",
+  "subtitle": "ЗИМНИЙ РУБЕЖ",
+  "serverName": "FRONTPOLE",
+  "serverAddress": "playru.frontpole.ru",
+  "slogan": "Россия против НАТО. Зима. Один фронт.",
+  "discord": "https://discord.gg/KNNWqJr3Ta",
+  "telegram": "https://t.me/frontpole",
+  "newsUrl": "",
+  "statusUrl": "",
+  "fights": "13-18,19-24",
+  "snow": true,
+  "newYear": true
+}

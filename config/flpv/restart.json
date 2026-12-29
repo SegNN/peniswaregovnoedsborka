@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "hour": 6,
+  "minute": 0,
+  "minUptimeMinutes": 10,
+  "stopServer": true,
+  "hudMinutes": 30
+}

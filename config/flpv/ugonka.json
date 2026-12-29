@@ -1,0 +1,43 @@
+{
+  "config": {
+    "version": 9,
+    "cooldownMinutes": 6,
+    "leaveRadius": 64.0,
+    "fuel": 0.5,
+    "models": [
+      "fordmustang69:fordmustang69",
+      "merc230:merc230",
+      "scout:scout",
+      "vaz2107:vaz2107",
+      "landcruiser:landcruiser",
+      "suburban:suburban"
+    ],
+    "alarmTicks": 100,
+    "markSeconds": 10,
+    "neutralEverySeconds": 30,
+    "trackMaxMinutes": 30,
+    "pickReach": 3.0,
+    "failCooldownSeconds": 5,
+    "successCostsUse": true,
+    "turnInRewards": {
+      "fordmustang69:fordmustang69": 280,
+      "merc230:merc230": 190,
+      "scout:scout": 120,
+      "vaz2107:vaz2107": 140,
+      "landcruiser:landcruiser": 240,
+      "suburban:suburban": 220
+    },
+    "turnInRewardDefault": 190,
+    "turnInFactionMaterials": 10,
+    "hourlyLimitDollars": 750,
+    "turnInSeconds": 3.0,
+    "stolenKeepHours": 72,
+    "stolenLifeMinutes": 60,
+    "stolenWarnMinutes": 5,
+    "activeShare": 0.8
+  },
+  "points": [],
+  "locked": [],
+  "cars": [],
+  "purge": []
+}

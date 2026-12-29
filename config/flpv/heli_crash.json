@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "enabled": true,
+  "everyMinMinutes": 150,
+  "everyMaxMinutes": 270,
+  "minPlayers": 8,
+  "from": "B3",
+  "to": "G6",
+  "flightDistance": 700,
+  "height": 60,
+  "speed": 38,
+  "zoneMargin": 60,
+  "playerDistance": 70,
+  "botsMin": 5,
+  "botsMax": 8,
+  "botsWakeRange": 140,
+  "scorch": true,
+  "fireMinutes": 25,
+  "gunsMin": 2,
+  "gunsMax": 3,
+  "gunTierMin": 4,
+  "gunTierMax": 6,
+  "ammoMin": 90,
+  "ammoMax": 180,
+  "loot": [
+    {
+      "id": "fracturepoint:ceramic_plate_level_iv",
+      "min": 2,
+      "max": 4,
+      "chance": 1.0
+    },
+    {
+      "id": "fracturepoint:composite_plate_level_iv",
+      "min": 1,
+      "max": 2,
+      "chance": 0.6
+    },
+    {
+      "id": "flpv:kit_vest_6b45",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "flpv:kit_vest_iotv",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "ivf:rpg29",
+      "min": 1,
+      "max": 1,
+      "chance": 0.35
+    },
+    {
+      "id": "ivf:launcher:pg29v",
+      "min": 1,
+      "max": 3,
+      "chance": 0.6
+    },
+    {
+      "id": "fullfud:fpv_drone",
+      "min": 1,
+      "max": 2,
+      "chance": 0.5
+    },
+    {
+      "id": "fullfud:fpv_controller",
+      "min": 1,
+      "max": 1,
+      "chance": 0.3
+    },
+    {
+      "id": "tacz:scope_mk5hd",
+      "min": 1,
+      "max": 1,
+      "chance": 0.4
+    },
+    {
+      "id": "tacz:muzzle_silencer_phantom_s1",
+      "min": 1,
+      "max": 1,
+      "chance": 0.4
+    },
+    {
+      "id": "flpv:bandage",
+      "min": 8,
+      "max": 16,
+      "chance": 1.0
+    },
+    {
+      "id": "flpv:medkit",
+      "min": 1,
+      "max": 2,
+      "chance": 1.0
+    },
+    {
+      "id": "flpv:cigarette",
+      "min": 40,
+      "max": 80,
+      "chance": 1.0
+    }
+  ]
+}

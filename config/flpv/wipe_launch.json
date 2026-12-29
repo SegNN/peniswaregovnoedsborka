@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "enabled": true,
+  "openHours": 3,
+  "battleDelayMinutes": 40,
+  "battleMinutes": 90,
+  "launchedFor": 0,
+  "launchedAt": 0,
+  "openUntil": 0,
+  "battleAt": 0,
+  "waiting": []
+}
