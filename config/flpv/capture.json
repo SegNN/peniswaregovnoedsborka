@@ -31,17 +31,17 @@
     "G7"
   ],
   "baseOwners": {
-    "A1": "blue",
     "C1": "blue",
     "F7": "red",
     "B1": "blue",
     "G6": "red",
-    "G7": "red"
+    "G7": "red",
+    "A1": "blue"
   },
   "ownersVersion": 50,
   "autoPickHour": 11,
   "autoPickedDay": "",
-  "basesVersion": 0,
+  "basesVersion": 166,
   "points": [],
   "lastLoser": "",
   "lastEndedAt": 0,

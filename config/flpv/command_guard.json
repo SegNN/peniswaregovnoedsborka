@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "enabled": true,
   "allowedRoots": [
     "report",
@@ -38,6 +38,10 @@
     "игнор",
     "kits",
     "group",
-    "группа"
+    "группа",
+    "bp",
+    "бп",
+    "battlepass",
+    "батлпасс"
   ]
 }

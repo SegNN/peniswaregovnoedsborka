@@ -4,3 +4,4 @@ mts_air:pilot
 mts_car:gunner
 ivf_car:driver
 ivf_bike:driver
+mts_air:gunner

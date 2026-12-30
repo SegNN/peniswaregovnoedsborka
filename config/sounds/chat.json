@@ -21,7 +21,9 @@
 		"soundEvent": "minecraft:block.note_block.chime"
 	},
 	"mentionKeywords": [
-		"@folowersyt"
+		"@folowersyt",
+		"@pigasik",
+		"@FolowersYT"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,

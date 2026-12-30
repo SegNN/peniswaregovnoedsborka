@@ -1,0 +1,14 @@
+{
+  "version": 5,
+  "dollarsPerCoin": 15,
+  "transferCooldownMs": 1500,
+  "maxTransfer": 100000000,
+  "keepTransactions": 40,
+  "generalWithdrawPerDay": 5000,
+  "generalTrophiesPerDay": 500,
+  "commanderWithdrawPerDay": 2000,
+  "commanderTrophiesPerDay": 150,
+  "commanderOrderTrophiesPerDay": 350,
+  "commanderArmourPerDay": 10000,
+  "orgTrophiesPerDay": 500
+}

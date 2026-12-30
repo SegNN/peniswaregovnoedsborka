@@ -41,7 +41,7 @@
       "comment": "If true, all planes will have the ability to use beacons for navigation.  This is false to allow pack authors to define new/old planes that have this capability, but can be turned on if you don't care about realism."
     },
     "giveManualsOnJoin": {
-      "value": true,
+      "value": false,
       "comment": "If true, then whenever a new player joins a world, they will be given a copy of the mod manuals, including a part scanner."
     },
     "performModCompatFunctions": {
@@ -162,7 +162,8 @@
     },
     "joinedPlayers": {
       "value": [
-        "01374159-f41e-3afb-a5e6-8c91a971e1b2"
+        "01374159-f41e-3afb-a5e6-8c91a971e1b2",
+        "91b9cfca-c424-33d8-b954-5c9dacbb0109"
       ],
       "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
     }

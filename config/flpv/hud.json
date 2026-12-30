@@ -1,0 +1,8 @@
+{
+  "capturePlate": true,
+  "wipeBar": true,
+  "scoreboard": false,
+  "alertVolume": 0.7,
+  "stunRing": true,
+  "cleanCockpit": true
+}

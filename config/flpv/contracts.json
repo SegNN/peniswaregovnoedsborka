@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "enabled": true,
   "perPlayer": 5,
   "tiers": [
@@ -167,6 +167,186 @@
       "targetMax": 14,
       "reward": 700,
       "weight": 2,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "REVIVE",
+      "title": "Поднять раненых союзников бинтом или аптечкой: %d",
+      "target": 1,
+      "targetMax": 2,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "BOT",
+      "title": "Убить мародёров или охрану конвоя: %d",
+      "target": 2,
+      "targetMax": 4,
+      "reward": 150,
+      "weight": 2,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "LUMBER",
+      "title": "Отработать смен на лесопилке: %d",
+      "target": 1,
+      "targetMax": 2,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "LOADER",
+      "title": "Перенести ящиков на складе грузчиков: %d",
+      "target": 10,
+      "targetMax": 20,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "FIGHT",
+      "title": "Провести минут в квадрате, за который идёт бой: %d",
+      "target": 10,
+      "targetMax": 15,
+      "reward": 150,
+      "weight": 2,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "BASE",
+      "title": "Сдать на склад ящиков снабжения или боеприпасов: %d",
+      "target": 1,
+      "targetMax": 2,
+      "reward": 150,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "SNOW",
+      "title": "Расчистить лопатой блоков снега: %d",
+      "target": 40,
+      "targetMax": 60,
+      "reward": 100,
+      "weight": 1,
+      "tier": 0,
+      "xp": 150
+    },
+    {
+      "job": "REVIVE",
+      "title": "Поднять раненых союзников бинтом или аптечкой: %d",
+      "target": 3,
+      "targetMax": 5,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "BOT",
+      "title": "Убить мародёров или охрану конвоя: %d",
+      "target": 6,
+      "targetMax": 8,
+      "reward": 300,
+      "weight": 2,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "LUMBER",
+      "title": "Отработать смен на лесопилке: %d",
+      "target": 3,
+      "targetMax": 4,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "LOADER",
+      "title": "Перенести ящиков на складе грузчиков: %d",
+      "target": 40,
+      "targetMax": 60,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "FIGHT",
+      "title": "Провести минут в квадрате, за который идёт бой: %d",
+      "target": 25,
+      "targetMax": 35,
+      "reward": 300,
+      "weight": 2,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "BASE",
+      "title": "Сдать на склад ящиков снабжения или боеприпасов: %d",
+      "target": 3,
+      "targetMax": 4,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "FAR",
+      "title": "Убить бойцов противника с расстояния от 100 м: %d",
+      "target": 1,
+      "targetMax": 2,
+      "reward": 300,
+      "weight": 2,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "TROPHY",
+      "title": "Сдать трофейного снаряжения, штук: %d",
+      "target": 3,
+      "targetMax": 5,
+      "reward": 300,
+      "weight": 1,
+      "tier": 1,
+      "xp": 250
+    },
+    {
+      "job": "FAR",
+      "title": "Убить бойцов противника с расстояния от 100 м: %d",
+      "target": 4,
+      "targetMax": 6,
+      "reward": 700,
+      "weight": 2,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "FIGHT",
+      "title": "Провести минут в квадрате, за который идёт бой: %d",
+      "target": 60,
+      "targetMax": 70,
+      "reward": 700,
+      "weight": 2,
+      "tier": 2,
+      "xp": 450
+    },
+    {
+      "job": "CAPTIVE",
+      "title": "Взять в плен бойца противника: надеть наручники",
+      "target": 1,
+      "targetMax": 1,
+      "reward": 700,
+      "weight": 1,
       "tier": 2,
       "xp": 450
     }

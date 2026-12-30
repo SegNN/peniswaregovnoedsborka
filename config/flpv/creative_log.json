@@ -1,5 +1,5 @@
 {
-  "nextId": 6,
+  "nextId": 9,
   "sessions": [
     {
       "id": 1,
@@ -2134,6 +2134,777 @@
           "count": 1
         }
       ]
+    },
+    {
+      "id": 6,
+      "uuid": "91b9cfca-c424-33d8-b954-5c9dacbb0109",
+      "name": "pigasik",
+      "start": 1798564013005,
+      "end": 1798565357768,
+      "how": "смена режима: spectator → creative",
+      "lines": [
+        {
+          "time": 1798564038441,
+          "kind": "take",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798564044438,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798564044939,
+          "kind": "take",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798564219837,
+          "kind": "take",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564220587,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564222589,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564223837,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564391441,
+          "kind": "drop",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564391936,
+          "kind": "drop",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798564392437,
+          "kind": "drop",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798564392687,
+          "kind": "drop",
+          "item": "fullfud:camera_drone",
+          "name": "Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564393439,
+          "kind": "drop",
+          "item": "fullfud:fp5flamingo",
+          "name": "FP5 Flamingo",
+          "count": 1
+        },
+        {
+          "time": 1798564427189,
+          "kind": "take",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798564427440,
+          "kind": "take",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798564436193,
+          "kind": "take",
+          "item": "allah:armor_smertnika",
+          "name": "Пояс смертника",
+          "count": 2
+        },
+        {
+          "time": 1798564457938,
+          "kind": "drop",
+          "item": "minecraft:chicken",
+          "name": "Сырая курица",
+          "count": 1
+        },
+        {
+          "time": 1798564591190,
+          "kind": "gone",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798564591190,
+          "kind": "take",
+          "item": "flpv:kit_don_helmet_heavy",
+          "name": "Тяжёлый шлем с забралом, емр «цифра»",
+          "count": 4
+        },
+        {
+          "time": 1798564607340,
+          "kind": "take",
+          "item": "fracturepoint:frontline_russian_armor_helmet",
+          "name": "Шлем фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564607340,
+          "kind": "gone",
+          "item": "flpv:kit_don_helmet_heavy",
+          "name": "Тяжёлый шлем с забралом, емр «цифра»",
+          "count": 4
+        },
+        {
+          "time": 1798564608091,
+          "kind": "take",
+          "item": "fracturepoint:frontline_russian_armor_helmet",
+          "name": "Шлем фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564618839,
+          "kind": "take",
+          "item": "fracturepoint:frontline_russian_armor_chestplate",
+          "name": "Бронежилет фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564618839,
+          "kind": "gone",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798564619088,
+          "kind": "take",
+          "item": "fracturepoint:frontline_russian_armor_chestplate",
+          "name": "Бронежилет фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564629340,
+          "kind": "gone",
+          "item": "minecraft:feather",
+          "name": "Перо",
+          "count": 1
+        },
+        {
+          "time": 1798564629340,
+          "kind": "take",
+          "item": "flpv:kit_don_ushanka",
+          "name": "Ушанка полевая",
+          "count": 1
+        },
+        {
+          "time": 1798564633344,
+          "kind": "gone",
+          "item": "flpv:kit_don_ushanka",
+          "name": "Ушанка полевая",
+          "count": 1
+        },
+        {
+          "time": 1798564633587,
+          "kind": "take",
+          "item": "flpv:kit_boots_trail",
+          "name": "Трекинговые ботинки, рейнджер грин",
+          "count": 2
+        },
+        {
+          "time": 1798564638095,
+          "kind": "gone",
+          "item": "flpv:kit_boots_trail",
+          "name": "Трекинговые ботинки, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798564638095,
+          "kind": "take",
+          "item": "flpv:kit_ghillie_legs_leaf",
+          "name": "Гили на штаны, листья, рейнджер грин",
+          "count": 4
+        },
+        {
+          "time": 1798564645090,
+          "kind": "take",
+          "item": "flpv:kit_pants_tracks",
+          "name": "Спортивные штаны, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798564645090,
+          "kind": "gone",
+          "item": "flpv:kit_ghillie_legs_leaf",
+          "name": "Гили на штаны, листья, рейнджер грин",
+          "count": 4
+        },
+        {
+          "time": 1798564645339,
+          "kind": "take",
+          "item": "flpv:kit_pants_tracks",
+          "name": "Спортивные штаны, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798564651841,
+          "kind": "gone",
+          "item": "fracturepoint:frontline_russian_armor_helmet",
+          "name": "Шлем фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564651841,
+          "kind": "take",
+          "item": "flpv:kit_patch_flag_ru",
+          "name": "Патч «Флаг России»",
+          "count": 4
+        },
+        {
+          "time": 1798564652090,
+          "kind": "gone",
+          "item": "fracturepoint:frontline_russian_armor_chestplate",
+          "name": "Бронежилет фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798564652090,
+          "kind": "take",
+          "item": "flpv:kit_patch_flag_ru",
+          "name": "Патч «Флаг России»",
+          "count": 4
+        },
+        {
+          "time": 1798564662840,
+          "kind": "take",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "M4A1 + фонарик PEQ-15 · Включение K",
+          "count": 1
+        },
+        {
+          "time": 1798564705340,
+          "kind": "take",
+          "item": "fullfud:camera_drone_battery",
+          "name": "Аккумулятор Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564706342,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_battery",
+          "name": "Аккумулятор Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798564706342,
+          "kind": "take",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798564712837,
+          "kind": "take",
+          "item": "parcool:traceur_boots",
+          "name": "Ботинки Трейсера",
+          "count": 1
+        },
+        {
+          "time": 1798564716589,
+          "kind": "take",
+          "item": "marbledsfirstaid:tonic",
+          "name": "Tonic",
+          "count": 1
+        },
+        {
+          "time": 1798564716589,
+          "kind": "gone",
+          "item": "flpv:kit_pants_tracks",
+          "name": "Спортивные штаны, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798564720339,
+          "kind": "gone",
+          "item": "marbledsfirstaid:tonic",
+          "name": "Tonic",
+          "count": 1
+        },
+        {
+          "time": 1798564720339,
+          "kind": "take",
+          "item": "marbledsfirstaid:syringe",
+          "name": "Syringe",
+          "count": 64
+        },
+        {
+          "time": 1798564732838,
+          "kind": "take",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798564732838,
+          "kind": "gone",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "M4A1 + фонарик PEQ-15 · Включение K",
+          "count": 1
+        },
+        {
+          "time": 1798564907189,
+          "kind": "gone",
+          "item": "parcool:traceur_boots",
+          "name": "Ботинки Трейсера",
+          "count": 1
+        },
+        {
+          "time": 1798564907189,
+          "kind": "take",
+          "item": "mts:qmp_s.mi28n",
+          "name": "Mi-28N Night Hunter 1996 obr. [Dark]",
+          "count": 1
+        },
+        {
+          "time": 1798565094188,
+          "kind": "take",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798565094188,
+          "kind": "gone",
+          "item": "mts:qmp_s.su25sm3",
+          "name": "Su-25SM3 Grach 2016 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565094440,
+          "kind": "take",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798565094440,
+          "kind": "gone",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798565102689,
+          "kind": "drop",
+          "item": "allah:nokia",
+          "name": "Детонатор Nokia",
+          "count": 1
+        },
+        {
+          "time": 1798565131938,
+          "kind": "gone",
+          "item": "allah:c4",
+          "name": "Заряд C4",
+          "count": 16
+        },
+        {
+          "time": 1798565131938,
+          "kind": "take",
+          "item": "mts:qmp_s.varta2_m2",
+          "name": "SBA Varta M2 Browning 2015 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565136444,
+          "kind": "gone",
+          "item": "minecraft:white_wool",
+          "name": "Белая шерсть",
+          "count": 1
+        },
+        {
+          "time": 1798565136689,
+          "kind": "take",
+          "item": "minecraft:white_wool",
+          "name": "Белая шерсть",
+          "count": 1
+        },
+        {
+          "time": 1798565138941,
+          "kind": "take",
+          "item": "mts:qmp_s.t72_tos",
+          "name": "TOS-1A Solsepek 2011 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "fracturepoint:frontline_russian_armor_chestplate",
+          "name": "Бронежилет фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "minecraft:mutton",
+          "name": "Сырая баранина",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "minecraft:rotten_flesh",
+          "name": "Гнилая плоть",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "allah:armor_smertnika",
+          "name": "Пояс смертника",
+          "count": 2
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "marbledsfirstaid:syringe",
+          "name": "Syringe",
+          "count": 64
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "flpv:kit_boots_trail",
+          "name": "Трекинговые ботинки, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "minecraft:white_wool",
+          "name": "Белая шерсть",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "fracturepoint:frontline_russian_armor_helmet",
+          "name": "Шлем фронтовой РФ",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "flpv:kit_patch_flag_ru",
+          "name": "Патч «Флаг России»",
+          "count": 8
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "mts:qmp_s.mi28n",
+          "name": "Mi-28N Night Hunter 1996 obr. [Dark]",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "mts:qmp_s.varta2_m2",
+          "name": "SBA Varta M2 Browning 2015 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "flpv:kit_pants_tracks",
+          "name": "Спортивные штаны, рейнджер грин",
+          "count": 1
+        },
+        {
+          "time": 1798565147193,
+          "kind": "gone",
+          "item": "mts:qmp_s.t72_tos",
+          "name": "TOS-1A Solsepek 2011 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565182189,
+          "kind": "take",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        },
+        {
+          "time": 1798565183439,
+          "kind": "take",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798565190189,
+          "kind": "take",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798565266441,
+          "kind": "take",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798565272691,
+          "kind": "take",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798565272691,
+          "kind": "gone",
+          "item": "fullfud:shahed_238_black",
+          "name": "Шахед-238 (чёрный)",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "uuid": "91b9cfca-c424-33d8-b954-5c9dacbb0109",
+      "name": "pigasik",
+      "start": 1798565398442,
+      "end": 1798567202008,
+      "how": "смена режима: survival → creative",
+      "lines": [
+        {
+          "time": 1798565502741,
+          "kind": "gone",
+          "item": "minecraft:torch",
+          "name": "Факел",
+          "count": 1
+        },
+        {
+          "time": 1798565502741,
+          "kind": "take",
+          "item": "mts:qmp_n.humvee",
+          "name": "HMMWV M1167A1 1985 obr. [Green]",
+          "count": 1
+        },
+        {
+          "time": 1798565532244,
+          "kind": "drop",
+          "item": "minecraft:rotten_flesh",
+          "name": "Гнилая плоть",
+          "count": 2
+        },
+        {
+          "time": 1798565597691,
+          "kind": "gone",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798565597691,
+          "kind": "take",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798565598443,
+          "kind": "take",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798565598443,
+          "kind": "gone",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798565600191,
+          "kind": "take",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798565600191,
+          "kind": "gone",
+          "item": "fullfud:monitor_control",
+          "name": "Монитор",
+          "count": 1
+        },
+        {
+          "time": 1798565605693,
+          "kind": "gone",
+          "item": "fullfud:camera_drone_controller",
+          "name": "Пульт Mavic 3T",
+          "count": 1
+        },
+        {
+          "time": 1798565607192,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 2
+        },
+        {
+          "time": 1798565609694,
+          "kind": "gone",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798565610197,
+          "kind": "take",
+          "item": "fullfud:fpv_goggles",
+          "name": "FPV-очки",
+          "count": 1
+        },
+        {
+          "time": 1798565683591,
+          "kind": "take",
+          "item": "flpv:strike_designator",
+          "name": "КПК Inbound",
+          "count": 1
+        },
+        {
+          "time": 1798565694842,
+          "kind": "gone",
+          "item": "fullfud:fpv_controller",
+          "name": "Пульт FPV",
+          "count": 1
+        },
+        {
+          "time": 1798565694842,
+          "kind": "take",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798565695841,
+          "kind": "take",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        },
+        {
+          "time": 1798565695841,
+          "kind": "gone",
+          "item": "fullfud:shahed_launcher",
+          "name": "Пусковая установка Шахед",
+          "count": 1
+        },
+        {
+          "time": 1798565783441,
+          "kind": "take",
+          "item": "explosives:pmn_1",
+          "name": "Противопехотная мина ПМН-2",
+          "count": 16
+        },
+        {
+          "time": 1798565783441,
+          "kind": "gone",
+          "item": "fullfud:fpv_drone_rpg26",
+          "name": "FPV-дрон (10 дюймов 6S, РПГ-26, сигнал x2)",
+          "count": 1
+        },
+        {
+          "time": 1798566081192,
+          "kind": "gone",
+          "item": "explosives:pmn_1",
+          "name": "Противопехотная мина ПМН-2",
+          "count": 16
+        },
+        {
+          "time": 1798566081192,
+          "kind": "take",
+          "item": "parcool:traceur_gloves",
+          "name": "Перчатки Трейсера",
+          "count": 1
+        },
+        {
+          "time": 1798566081692,
+          "kind": "gone",
+          "item": "parcool:traceur_gloves",
+          "name": "Перчатки Трейсера",
+          "count": 1
+        },
+        {
+          "time": 1798566081692,
+          "kind": "take",
+          "item": "parcool:zipline_rope",
+          "name": "Верёвка зиплайна",
+          "count": 64
+        },
+        {
+          "time": 1798566092192,
+          "kind": "gone",
+          "item": "fullfud:geran5",
+          "name": "Герань-5",
+          "count": 1
+        },
+        {
+          "time": 1798566092192,
+          "kind": "take",
+          "item": "tacz:modern_kinetic_gun",
+          "name": "AK47",
+          "count": 1
+        },
+        {
+          "time": 1798566169005,
+          "kind": "drop",
+          "item": "fullfud:launcherfp5",
+          "name": "Пусковая FP5",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "uuid": "833e19cd-0cbf-48ec-8f9c-8dc5669e307d",
+      "name": "FolowersYT",
+      "start": 1798623536632,
+      "end": 0,
+      "how": "смена режима: spectator → creative",
+      "lines": []
     }
   ]
 }
