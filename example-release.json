@@ -1,0 +1,10 @@
+{
+  "sourceRepository": "SegNN/mods-on-wars-source",
+  "files": [
+    {
+      "path": "mods/example-skins.jar",
+      "sha256": "9cb9f5bfa4e8c3310a9dbbdcb3d4ae972051a4a29c0bfb4cdeda0531089fdc66"
+    }
+  ],
+  "sourceCommit": "f8d0d69cef6bcca428d7acff1f47208df54cdc04"
+}
