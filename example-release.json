@@ -4,7 +4,11 @@
     {
       "sha256": "555540773d8a308e0ccb676a1af6170d6427e1db679224562fefe0f7bf9d1333",
       "path": "mods/example-bodycam-1.0.0.jar"
+    },
+    {
+      "path": "mods/fpsalut-1.0.0.jar",
+      "sha256": "c138be7f03a6af71b54f5a2957f1507f971dbf1bf39f769d9010874be970803c"
     }
   ],
-  "sourceCommit": "b2e9af8089cecd4440d1a86343e06f7a284f0a72"
+  "sourceCommit": "c926b73cdba073160a9e0f85da992bb4af100969"
 }
