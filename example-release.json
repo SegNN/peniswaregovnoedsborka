@@ -1,10 +1,10 @@
 {
+  "sourceRepository": "SegNN/mods-on-wars-source",
+  "sourceCommit": "2ec414a2da1983c18f1637d4779669aaf4a23f11",
   "files": [
     {
-      "path": "mods/example-bodycam-1.0.0.jar",
-      "sha256": "ecff67bed70dba47096a3a026c9bc479982cbde09b4e9efa42b505a08bb3685a"
+      "sha256": "9543548ea64434fefd75dd6404d8f6c7a55845c07645f66508e5a7514c2006e4",
+      "path": "mods/flpsvo-1.0.2.jar"
     }
-  ],
-  "sourceRepository": "SegNN/mods-on-wars-source",
-  "sourceCommit": "9565b15483d4e0b7217096d4d1b983fb73a50b32"
+  ]
 }
