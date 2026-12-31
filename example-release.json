@@ -1,17 +1,17 @@
 {
   "sourceRepository": "SegNN/mods-on-wars-source",
-  "sourceCommit": "e52724e315bdd2f55d577f59f7bbc556ea5a2225",
+  "sourceCommit": "1f22eff8d11b14f521e1a75f3fd6c971a29bcf49",
   "files": [
     {
       "sha256": "b546b438a16eec71709d383442510f3752cf7b3a60df9ffde945f272ea1050d3",
       "path": "mods/example-rampage.jar"
     },
     {
-      "sha256": "a91ed36c6720f53a7375cfccca70b9c900ae4518461726024dc5b6a4fe66e2c2",
+      "sha256": "2895a27fefbc292ed8523957ae7a8c01a4e600c19e3433269d161b906b6a0afd",
       "path": "emotes/rampage1.json"
     },
     {
-      "sha256": "97ded35c2ac22b90f6bc17ba107f888eb140a67d7522e1aee220fd1155aeabcc",
+      "sha256": "b3e0548a03be5ff0ee71d7fa676c3be74d1b42b6b2e256acf2912372fc40a54e",
       "path": "emotes/rampage1.png"
     }
   ]
