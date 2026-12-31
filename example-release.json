@@ -1,10 +1,10 @@
 {
   "files": [
     {
-      "sha256": "8abb185f81d48bb84b5935aa32c87d45c6c749964b42bd05315f2fe87d9b7fed",
-      "path": "mods/shadedwar-3.0.0-FP.737+forge-1.20.1.jar"
+      "sha256": "96020f59845a92fdf29a41293cf2a7a18f92ece31220a56aa32194808b890eae",
+      "path": "mods/example-skins.jar"
     }
   ],
-  "sourceRepository": "SegNN/mods-on-wars-source",
-  "sourceCommit": "4685b672160d29b1805ecb1e6b6becd8f81b6183"
+  "sourceCommit": "dfe80f954b09a056a826f9cf7c5396ca02871738",
+  "sourceRepository": "SegNN/mods-on-wars-source"
 }
