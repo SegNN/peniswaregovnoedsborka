@@ -1,10 +1,10 @@
 {
-  "sourceCommit": "8aee8dfa498183aa5543c854054150fa66189a08",
+  "sourceRepository": "SegNN/mods-on-wars-source",
+  "sourceCommit": "2d23a851aa02eee912a732ebfd52ac349f4b3630",
   "files": [
     {
-      "path": "mods/ivf-0.1.0.jar",
-      "sha256": "ff887eb295b5723f75430f03ee2a341cecb0b3b5180a5029c01f487496b42221"
+      "sha256": "b2e911ccadbf0be98fa2b945c1dd449aac3ecec007c32da18fbf2bb2afc9168b",
+      "path": "mods/ivf-0.1.0.jar"
     }
-  ],
-  "sourceRepository": "SegNN/mods-on-wars-source"
+  ]
 }
