@@ -1,10 +1,10 @@
 {
-  "sourceCommit": "e502f18669f04aa3edf3a35557b8cf2f7353e5c6",
-  "sourceRepository": "SegNN/mods-on-wars-source",
+  "sourceCommit": "d3228a47ea9590c8c32a9c45c866c84b1364b86f",
   "files": [
     {
-      "sha256": "36d7000ad9b6cfc5aaece8015d0fa0a3183cb82b8102fd0a5ac75a0a75168337",
-      "path": "mods/flpsvo-1.0.2.jar"
+      "sha256": "85e301234d78cced015691a0f1767ea8b2cdaeffeef7afa8f9e69327b7cd556a",
+      "path": "mods/ivf-0.1.0.jar"
     }
-  ]
+  ],
+  "sourceRepository": "SegNN/mods-on-wars-source"
 }
