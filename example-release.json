@@ -1,10 +1,10 @@
 {
+  "sourceRepository": "SegNN/mods-on-wars-source",
+  "sourceCommit": "90f17b77b5d884a2430b54b8e3e5a88421494d0c",
   "files": [
     {
-      "sha256": "96020f59845a92fdf29a41293cf2a7a18f92ece31220a56aa32194808b890eae",
-      "path": "mods/example-skins.jar"
+      "path": "mods/flpsvo-1.0.2.jar",
+      "sha256": "127de113007eb6862367df4564ed326131b209aadd987e6f8f4c307bc925dd36"
     }
-  ],
-  "sourceCommit": "dfe80f954b09a056a826f9cf7c5396ca02871738",
-  "sourceRepository": "SegNN/mods-on-wars-source"
+  ]
 }
