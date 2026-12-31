@@ -1,14 +1,18 @@
 {
   "sourceRepository": "SegNN/mods-on-wars-source",
+  "sourceCommit": "e52724e315bdd2f55d577f59f7bbc556ea5a2225",
   "files": [
     {
-      "sha256": "5f886e69f4d464e2ff5e2332f1778641a1d52932ce09c90f20669af91c9d9313",
-      "path": "mods/flpsvo-1.0.2.jar"
+      "sha256": "b546b438a16eec71709d383442510f3752cf7b3a60df9ffde945f272ea1050d3",
+      "path": "mods/example-rampage.jar"
     },
     {
-      "sha256": "4ea9fa45cd95e3e6e658a5f6958f6fb524df32a3aa075ddbb7efc998e9e5f4ad",
-      "path": "mods/shadedwar-3.0.0-FP.737+forge-1.20.1.jar"
+      "sha256": "a91ed36c6720f53a7375cfccca70b9c900ae4518461726024dc5b6a4fe66e2c2",
+      "path": "emotes/rampage1.json"
+    },
+    {
+      "sha256": "97ded35c2ac22b90f6bc17ba107f888eb140a67d7522e1aee220fd1155aeabcc",
+      "path": "emotes/rampage1.png"
     }
-  ],
-  "sourceCommit": "c6ba64aa15070daf1775cd530a7fffabe427c03e"
+  ]
 }
