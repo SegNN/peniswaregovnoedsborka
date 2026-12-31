@@ -1,10 +1,10 @@
 {
   "sourceRepository": "SegNN/mods-on-wars-source",
-  "sourceCommit": "4ea2abb3433e788ca4bfe9ad9f5213885dc0dddb",
   "files": [
     {
-      "sha256": "0bcb79e7461a6ef82a3ca8f712056025c86d1afe02fb79362f845afede98ed6a",
+      "sha256": "555540773d8a308e0ccb676a1af6170d6427e1db679224562fefe0f7bf9d1333",
       "path": "mods/example-bodycam-1.0.0.jar"
     }
-  ]
+  ],
+  "sourceCommit": "b2e9af8089cecd4440d1a86343e06f7a284f0a72"
 }
