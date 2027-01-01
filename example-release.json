@@ -15,8 +15,8 @@
     },
     {
       "path": "mods/field-dynamics-1.0.0.jar",
-      "sha256": "f01cfc5d1405477538de467f2d4fcba64e801bd8a88df8b0c339ee53f2cb9ec2"
+      "sha256": "b842e33a04ea0f3ffe20e09e5c89c364d2701634b3e5158f835a4a7472e520b2"
     }
   ],
-  "sourceCommit": "f9f8d85b7eec14fd4555ebba7dff81dc7f738e84"
+  "sourceCommit": "8660adeccbb1969588e4296b9be28b1b9b61a4ad"
 }
