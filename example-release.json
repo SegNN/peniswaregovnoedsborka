@@ -10,13 +10,13 @@
       "sha256": "c138be7f03a6af71b54f5a2957f1507f971dbf1bf39f769d9010874be970803c"
     },
     {
-      "path": "mods/ivf-0.1.0.jar",
-      "sha256": "d6d0e39d74f5f0f11f113ef50b562af24b61e4b6e6e85b783e930671d7a3ff1e"
+      "path": "mods/field-dynamics-1.0.0.jar",
+      "sha256": "840527cd6d700e2be9dc7a87b3baad1f24ae3f83feecd2e3b9766f68ee04adc9"
     },
     {
-      "path": "mods/field-dynamics-1.0.0.jar",
-      "sha256": "239cbb0cb2c5832e2adb25e19670a45b07125f32bbea27cf3b8055b3b6e7906c"
+      "path": "mods/ivf-0.1.0.jar",
+      "sha256": "30e7fb548c730adbdf41d3820f69eb536d42335e6c15c0f371b12b415748c9f2"
     }
   ],
-  "sourceCommit": "cc09922a053c39ee4439a8fa5fa86a200e6229a3"
+  "sourceCommit": "31a60f0e5e129466c228ad2ed7077feceeda4dd2"
 }
