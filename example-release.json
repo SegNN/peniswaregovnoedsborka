@@ -11,12 +11,12 @@
     },
     {
       "path": "mods/field-dynamics-1.0.0.jar",
-      "sha256": "2f5d9b2414cb47d7c98857ffa6977b21362e21b8291cdbaff695abc6f4be3329"
+      "sha256": "2cd9cb01bf360c5ce36c12e5d884027066a11258956cf5393c90359eb8dc485a"
     },
     {
       "path": "mods/ivf-0.1.0.jar",
       "sha256": "ee2cfd5bded523b71431b84def970e1bdc2a16fc477644645ff3443d1adda0fa"
     }
   ],
-  "sourceCommit": "2528a88bb5be33d4147f30a4ba8717c72bb0b34f"
+  "sourceCommit": "a3c77ce25861f24e4fe3f52c83aa483dcff77b23"
 }
